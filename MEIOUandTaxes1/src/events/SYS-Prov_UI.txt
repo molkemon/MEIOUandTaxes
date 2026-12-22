@@ -10842,7 +10842,13 @@ country_event = {
 			custom_tooltip = POP_CLNotHasPow_70
 			custom_tooltip = DGMissionary
 			custom_tooltip = missionary_organisation_tt
-			hidden_effect = { country_event = { id = DG_Convert.101 } }
+			hidden_effect = {
+				if = {
+					limit = { Dialog_Free = { type = DG } }
+					Dialog_Deselect = { type = DG } # the pinned provinces
+					country_event = { id = DG_Convert.101 }
+				}
+			}
 		}
 		else = {
 			custom_tooltip = Rights_UI_AllOf
@@ -10850,7 +10856,13 @@ country_event = {
 			custom_tooltip = POP_CLNotHasPow_70
 			custom_tooltip = DGMissionary
 			custom_tooltip = missionary_organisation_tt
-			hidden_effect = { country_event = { id = DG_Convert.101 } }
+			hidden_effect = {
+				if = {
+					limit = { Dialog_Free = { type = DG } }
+					Dialog_Deselect = { type = DG } # the pinned provinces
+					country_event = { id = DG_Convert.101 }
+				}
+			}
 		}
 		ai_chance = {
 			factor = 0
