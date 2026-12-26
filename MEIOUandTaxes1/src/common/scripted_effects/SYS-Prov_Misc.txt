@@ -447,6 +447,7 @@ Prov_PowInit = {
 	multiply_key = { lhs = Tax_EfficDir which = Admin_EfficDir }
 }
 Prov_TaxInit = {
+	set_key = { lhs = TaxD_TotalLast which = TaxD_Total } # last year, province view
 	set_key = { lhs = TaxD_Total value = 0 }
 	if = {
 		limit = {
@@ -1688,6 +1689,16 @@ Prov_DoLoyBU = {
 
 	set_key = { lhs = Crpt_Other which = Modi_Corruption }
 	multiply_key = { lhs = Tmp_0 which = Crpt_Other }
+	set_key = { lhs = Crpt_Rest which = Tmp_0 } # where corruption settles, province view
+	multiply_key = { lhs = Crpt_Rest value = 100 }
+	if = {
+		limit = { check_key = { lhs = Crpt_Rest value = 90 } }
+		set_key = { lhs = Crpt_Rest value = 90 }
+	}
+	else_if = {
+		limit = { NOT = { check_key = { lhs = Crpt_Rest value = 0 } } }
+		set_key = { lhs = Crpt_Rest value = 0 }
+	}
 	
 	## Calc annual corruption (loyalty) change
 	# Loyalty has inertia, so add Loy * -1 to the monthly change. 100 loyalty is -1.00 effect
@@ -5072,6 +5083,7 @@ Prov_OwnerChange_BU = {
 }
 
 Prov_OwnerChange_effect = {
+	ProvView_Forget = yes
 	set_key = { lhs = YearsOfRule value = 0 }
 	set_key = { lhs = YearTimer25 value = 0 }
 	clr_province_flag = PlayerTaxCost

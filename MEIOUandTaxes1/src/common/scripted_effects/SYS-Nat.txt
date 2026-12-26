@@ -1234,6 +1234,7 @@ Nat_MainCalc = {
 
 Nat_Display = {
 	TopBar_Refresh = yes
+	every_owned_province = { ProvView_Refresh = yes }
 	if = {
 		limit = { has_country_flag = mtui_atlas_open }
 		Atlas_Refresh = yes

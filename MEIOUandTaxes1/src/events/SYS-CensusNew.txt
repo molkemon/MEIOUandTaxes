@@ -1711,6 +1711,7 @@ country_event = {
 						ai = no
 					}
 					Nat_Display = yes
+					every_owned_province = { ProvView_Records = yes }
 				}
 			}
 		}
