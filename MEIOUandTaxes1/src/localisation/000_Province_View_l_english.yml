@@ -2,49 +2,9 @@
  province_tab1_culture: "[Root.Culture.GetName]"
  province_tab1_culture_tt: "This province culture is §G[Root.Culture.GetName]§!\n§T[Disp_Culture_Conversion]§!"
 
- province_tab1_pop1_dev: "[GV_Dev_Rural]"
- province_tab1_pop1_dev_tt: "\n£mod_classes£\n\n\n                      £mod_pop_SF££5px££mod_pop_TR£\n       Food:        £1px£§v[GV51_SF_FillFoodD]§!   £3px£§v[GV51_NM_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_SF_FillLifeD]§!   £3px£§v[GV51_NM_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_SF_FillComfortD]§!   £3px£§f[GV51_NM_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_SF_FillLuxuryD]§!   £3px£§Q[GV51_NM_FillLuxuryD]§!\n       Knowledge:§u[GV51_SF_FillKnowledgeD]§!   £3px£§u[GV51_NM_FillKnowledgeD]§!\n\nTotal:             £1px£[GV43_SF_Total]  [GV43_NM_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_SF_Ratio]§!   £3px£§T[GV33_NM_Ratio]§!  £1px££mod_pop_percentage2£\nFreedom:          §T[GV33_SF_Freedom]§!                  £3px££mod_pop_percentage2£\nIdeal:                              £1px£§Y[GV_Ideal_NomadSize]§!  £1px££mod_pop_thousands_small£\n\nBirth:               £1px£§Y[GV33_SF_Birth]§!   £3px£§Y[GV33_NM_Birth]§!\nImmigration:     §G[GV33_SF_In]§!   £3px£§G[GV33_NM_In]§!\nEmigration:       §R[GV33_SF_Out]§!   £3px£§R[GV33_NM_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_SF_Promoted]§!   £3px£§Y[GV33_NM_Promoted]§!\nDemoted:         £2px£§Y[GV33_SF_Demoted]§!   £3px£§Y[GV33_NM_Demoted]§!\n\nPer person:     £3px£§G[GV_SF_WealthPP]§!  §G[GV_NM_WealthPP]§!  £1px£¤"
- province_tab1_pop1_a: "[GV_Class_Rural] k"
- province_tab1_pop1_a_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_4££5px££mtui_pop_TR_4£\nTotal:             £1px£[GV43_SF_Total]  [GV43_NM_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_SF_Ratio]§!   £3px£§T[GV33_NM_Ratio]§!  £1px££mod_pop_percentage2£\nFreedom:          §T[GV33_SF_Freedom]§!                  £3px££mod_pop_percentage2£\nIdeal:                              £1px£§Y[GV_Ideal_NomadSize]§!  £1px££mod_pop_thousands_small£"
- province_tab1_pop1_b: "[GV_Class_RuralChange] k"
- province_tab1_pop1_b_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_5££5px££mtui_pop_TR_5£\nBirth:               £1px£§Y[GV33_SF_Birth]§!   £3px£§Y[GV33_NM_Birth]§!\nImmigration:     §G[GV33_SF_In]§!   £3px£§G[GV33_NM_In]§!\nEmigration:       §R[GV33_SF_Out]§!   £3px£§R[GV33_NM_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_SF_Promoted]§!   £3px£§Y[GV33_NM_Promoted]§!\nDemoted:         £2px£§Y[GV33_SF_Demoted]§!   £3px£§Y[GV33_NM_Demoted]§!"
- province_tab1_pop1_c: "[GV_Class_RuralWealthPC]§!¤"
- province_tab1_pop1_c_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_1££5px££mtui_pop_TR_1£\nPer person:     £3px£§G[GV_SF_WealthPP]§!  §G[GV_NM_WealthPP]§!  £1px£¤"
- province_tab1_pop1_d: "[GV_Class_RuralFillLifeC] %"
- province_tab1_pop1_d_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_5££5px££mtui_pop_TR_5£\n       Food:        £1px£§v[GV51_SF_FillFoodD]§!   £3px£§v[GV51_NM_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_SF_FillLifeD]§!   £3px£§v[GV51_NM_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_SF_FillComfortD]§!   £3px£§f[GV51_NM_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_SF_FillLuxuryD]§!   £3px£§Q[GV51_NM_FillLuxuryD]§!\n       Knowledge:§u[GV51_SF_FillKnowledgeD]§!   £3px£§u[GV51_NM_FillKnowledgeD]§!"
 
- province_tab1_pop2_dev: "[GV_Dev_Urban]"
- province_tab1_pop2_dev_tt: "\n£mod_classes£\n\n\n                      £mod_pop_RE£\n       Food:        £1px£§v[GV51_RE_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_RE_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_RE_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_RE_FillLuxuryD]§!\n       Knowledge:§u[GV51_RE_FillKnowledgeD]§!\n\nTotal:             £1px£[GV43_RE_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_RE_Ratio]§!  £1px££mod_pop_percentage2£\nIdeal:             £3px£§Y[GV_Ideal_ResidentSize]§!  £1px££mod_pop_thousands_small£\n\nBirth:               £1px£§Y[GV33_RE_Birth]§!\nImmigration:     §G[GV33_RE_In]§!\nEmigration:       §R[GV33_RE_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_RE_Promoted]§!\nDemoted:         £2px£§Y[GV33_RE_Demoted]§!\n\nPer person:     £3px£§G[GV_RE_WealthPP]§!  £1px£¤"
- province_tab1_pop2_a: "[GV_Class_Urban] k"
- province_tab1_pop2_a_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_RE_3£\nTotal:             £1px£[GV43_RE_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_RE_Ratio]§!  £1px££mod_pop_percentage2£\nIdeal:             £3px£§Y[GV_Ideal_ResidentSize]§!  £1px££mod_pop_thousands_small£"
- province_tab1_pop2_b: "[GV_Class_UrbanChange] k"
- province_tab1_pop2_b_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_RE_5£\nBirth:               £1px£§Y[GV33_RE_Birth]§!\nImmigration:     §G[GV33_RE_In]§!\nEmigration:       §R[GV33_RE_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_RE_Promoted]§!\nDemoted:         £2px£§Y[GV33_RE_Demoted]§!"
- province_tab1_pop2_c: "[GV_Class_UrbanWealthPC]§!¤"
- province_tab1_pop2_c_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_RE_1£\nPer person:     £3px£§G[GV_RE_WealthPP]§!  £1px£¤"
- province_tab1_pop2_d: "[GV_Class_UrbanFillLifeC] %"
- province_tab1_pop2_d_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_RE_5£\n       Food:        £1px£§v[GV51_RE_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_RE_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_RE_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_RE_FillLuxuryD]§!\n       Knowledge:§u[GV51_RE_FillKnowledgeD]§!"
 
- province_tab1_pop3_dev: "[GV_Dev_Notables]"
- province_tab1_pop3_dev_tt: "\n£mod_classes£\n\n\n                      £mod_pop_BG££5px££mod_pop_NO££5px££mod_pop_CL£\n       Food:        £1px£§v[GV51_BG_FillFoodD]§!   £3px£§v[GV51_NO_FillFoodD]§!   £3px£§v[GV51_CL_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_BG_FillLifeD]§!   £3px£§v[GV51_NO_FillLifeD]§!   £3px£§v[GV51_CL_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_BG_FillComfortD]§!   £3px£§f[GV51_NO_FillComfortD]§!   £3px£§f[GV51_CL_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_BG_FillLuxuryD]§!   £3px£§Q[GV51_NO_FillLuxuryD]§!   £3px£§Q[GV51_CL_FillLuxuryD]§!\n       Knowledge:§u[GV51_BG_FillKnowledgeD]§!   £3px£§u[GV51_NO_FillKnowledgeD]§!   £3px£§u[GV51_CL_FillKnowledgeD]§!\n\nTotal:             £1px£[GV43_BG_Total]  [GV43_NO_Total]  [GV43_CL_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_BG_Ratio]§!   £3px£§T[GV33_NO_Ratio]§!   £3px£§T[GV33_CL_Ratio]§!  £1px££mod_pop_percentage2£\nIdeal:             £3px£§Y[GV43_Ideal_BurgherSize]§!                                   £1px££mod_pop_thousands_small£\n\nBirth:               £1px£§Y[GV33_BG_Birth]§!   £3px£§Y[GV33_NO_Birth]§!   £3px£§Y[GV33_CL_Birth]§!\nImmigration:     §G[GV33_BG_In]§!   £3px£§G[GV33_NO_In]§!   £3px£§G[GV33_CL_In]§!\nEmigration:       §R[GV33_BG_Out]§!   £3px£§R[GV33_NO_Out]§!   £3px£§R[GV33_CL_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_BG_Promoted]§!   £3px£§Y[GV33_NO_Promoted]§!   £3px£§Y[GV33_CL_Promoted]§!\nDemoted:         £2px£§Y[GV33_BG_Demoted]§!   £3px£§Y[GV33_NO_Demoted]§!   £3px£§Y[GV33_CL_Demoted]§!\n\nPer person:     £3px£§G[GV_BG_WealthPP]§!  §G[GV_NO_WealthPP]§!  §G[GV_CL_WealthPP]§!  £1px£¤"
- province_tab1_pop3_a: "[GV_Class_Notables] k"
- province_tab1_pop3_a_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_BG_3££5px££mtui_pop_NO_3££5px££mtui_pop_CL_3£\nTotal:             £1px£[GV43_BG_Total]  [GV43_NO_Total]  [GV43_CL_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_BG_Ratio]§!   £3px£§T[GV33_NO_Ratio]§!   £3px£§T[GV33_CL_Ratio]§!  £1px££mod_pop_percentage2£\nIdeal:             £3px£§Y[GV43_Ideal_BurgherSize]§!                                   £1px££mod_pop_thousands_small£"
- province_tab1_pop3_b: "[GV_Class_NotablesChange] k"
- province_tab1_pop3_b_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_BG_5££5px££mtui_pop_NO_5££5px££mtui_pop_CL_5£\nBirth:               £1px£§Y[GV33_BG_Birth]§!   £3px£§Y[GV33_NO_Birth]§!   £3px£§Y[GV33_CL_Birth]§!\nImmigration:     §G[GV33_BG_In]§!   £3px£§G[GV33_NO_In]§!   £3px£§G[GV33_CL_In]§!\nEmigration:       §R[GV33_BG_Out]§!   £3px£§R[GV33_NO_Out]§!   £3px£§R[GV33_CL_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_BG_Promoted]§!   £3px£§Y[GV33_NO_Promoted]§!   £3px£§Y[GV33_CL_Promoted]§!\nDemoted:         £2px£§Y[GV33_BG_Demoted]§!   £3px£§Y[GV33_NO_Demoted]§!   £3px£§Y[GV33_CL_Demoted]§!"
- province_tab1_pop3_c: "[GV_Class_NotablesWealthPC]§!¤"
- province_tab1_pop3_c_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_BG_1££5px££mtui_pop_NO_1££5px££mtui_pop_CL_1£\nPer person:     £3px£§G[GV_BG_WealthPP]§!  §G[GV_NO_WealthPP]§!  §G[GV_CL_WealthPP]§!  £1px£¤"
- province_tab1_pop3_d: "[GV_Class_NotablesFillLifeC] %"
- province_tab1_pop3_d_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_BG_5££5px££mtui_pop_NO_5££5px££mtui_pop_CL_5£\n       Food:        £1px£§v[GV51_BG_FillFoodD]§!   £3px£§v[GV51_NO_FillFoodD]§!   £3px£§v[GV51_CL_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_BG_FillLifeD]§!   £3px£§v[GV51_NO_FillLifeD]§!   £3px£§v[GV51_CL_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_BG_FillComfortD]§!   £3px£§f[GV51_NO_FillComfortD]§!   £3px£§f[GV51_CL_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_BG_FillLuxuryD]§!   £3px£§Q[GV51_NO_FillLuxuryD]§!   £3px£§Q[GV51_CL_FillLuxuryD]§!\n       Knowledge:§u[GV51_BG_FillKnowledgeD]§!   £3px£§u[GV51_NO_FillKnowledgeD]§!   £3px£§u[GV51_CL_FillKnowledgeD]§!"
 
- province_tab1_poptot_dev: "[GV_Dev_Total]"
- province_tab1_poptot_dev_tt: "\n£mod_classes£\n\n\n                      £mod_pop_SF££5px££mod_pop_RE££5px££mod_pop_TR££5px££mod_pop_BG££5px££mod_pop_NO££5px££mod_pop_CL£\n       Food:        £1px£§v[GV51_SF_FillFoodD]§!   £3px£§v[GV51_RE_FillFoodD]§!   £3px£§v[GV51_NM_FillFoodD]§!   £3px£§v[GV51_BG_FillFoodD]§!   £3px£§v[GV51_NO_FillFoodD]§!   £3px£§v[GV51_CL_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_SF_FillLifeD]§!   £3px£§v[GV51_RE_FillLifeD]§!   £3px£§v[GV51_NM_FillLifeD]§!   £3px£§v[GV51_BG_FillLifeD]§!   £3px£§v[GV51_NO_FillLifeD]§!   £3px£§v[GV51_CL_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_SF_FillComfortD]§!   £3px£§f[GV51_RE_FillComfortD]§!   £3px£§f[GV51_NM_FillComfortD]§!   £3px£§f[GV51_BG_FillComfortD]§!   £3px£§f[GV51_NO_FillComfortD]§!   £3px£§f[GV51_CL_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_SF_FillLuxuryD]§!   £3px£§Q[GV51_RE_FillLuxuryD]§!   £3px£§Q[GV51_NM_FillLuxuryD]§!   £3px£§Q[GV51_BG_FillLuxuryD]§!   £3px£§Q[GV51_NO_FillLuxuryD]§!   £3px£§Q[GV51_CL_FillLuxuryD]§!\n       Knowledge:§u[GV51_SF_FillKnowledgeD]§!   £3px£§u[GV51_RE_FillKnowledgeD]§!   £3px£§u[GV51_NM_FillKnowledgeD]§!   £3px£§u[GV51_BG_FillKnowledgeD]§!   £3px£§u[GV51_NO_FillKnowledgeD]§!   £3px£§u[GV51_CL_FillKnowledgeD]§!\n\nTotal:             £1px£[GV43_SF_Total]  [GV43_RE_Total]  [GV43_NM_Total]  [GV43_BG_Total]  [GV43_NO_Total]  [GV43_CL_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_SF_Ratio]§!   £3px£§T[GV33_RE_Ratio]§!   £3px£§T[GV33_NM_Ratio]§!   £3px£§T[GV33_BG_Ratio]§!   £3px£§T[GV33_NO_Ratio]§!   £3px£§T[GV33_CL_Ratio]§!  £1px££mod_pop_percentage2£\nFreedom:          §T[GV33_SF_Freedom]§!                                                                                    £3px££mod_pop_percentage2£\nIdeal:                              £1px£§Y[GV_Ideal_ResidentSize]§!  §Y[GV_Ideal_NomadSize]§!  §Y[GV43_Ideal_BurgherSize]§!                                   £1px££mod_pop_thousands_small£\n\nBirth:               £1px£§Y[GV33_SF_Birth]§!   £3px£§Y[GV33_RE_Birth]§!   £3px£§Y[GV33_NM_Birth]§!   £3px£§Y[GV33_BG_Birth]§!   £3px£§Y[GV33_NO_Birth]§!   £3px£§Y[GV33_CL_Birth]§!\nImmigration:     §G[GV33_SF_In]§!   £3px£§G[GV33_RE_In]§!   £3px£§G[GV33_NM_In]§!   £3px£§G[GV33_BG_In]§!   £3px£§G[GV33_NO_In]§!   £3px£§G[GV33_CL_In]§!\nEmigration:       §R[GV33_SF_Out]§!   £3px£§R[GV33_RE_Out]§!   £3px£§R[GV33_NM_Out]§!   £3px£§R[GV33_BG_Out]§!   £3px£§R[GV33_NO_Out]§!   £3px£§R[GV33_CL_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_SF_Promoted]§!   £3px£§Y[GV33_RE_Promoted]§!   £3px£§Y[GV33_NM_Promoted]§!   £3px£§Y[GV33_BG_Promoted]§!   £3px£§Y[GV33_NO_Promoted]§!   £3px£§Y[GV33_CL_Promoted]§!\nDemoted:         £2px£§Y[GV33_SF_Demoted]§!   £3px£§Y[GV33_RE_Demoted]§!   £3px£§Y[GV33_NM_Demoted]§!   £3px£§Y[GV33_BG_Demoted]§!   £3px£§Y[GV33_NO_Demoted]§!   £3px£§Y[GV33_CL_Demoted]§!\n\nPer person:     £3px£§G[GV_SF_WealthPP]§!  §G[GV_RE_WealthPP]§!  §G[GV_NM_WealthPP]§!  §G[GV_BG_WealthPP]§!  §G[GV_NO_WealthPP]§!  §G[GV_CL_WealthPP]§!  £1px£¤"
- province_tab1_poptot_a: "[GV_Class_Total] k"
- province_tab1_poptot_a_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_4££5px££mtui_pop_RE_4££5px££mtui_pop_TR_4££5px££mtui_pop_BG_4££5px££mtui_pop_NO_4££5px££mtui_pop_CL_4£\nTotal:             £1px£[GV43_SF_Total]  [GV43_RE_Total]  [GV43_NM_Total]  [GV43_BG_Total]  [GV43_NO_Total]  [GV43_CL_Total]  £1px££mod_pop_thousands_small£\nRatio:               §T[GV33_SF_Ratio]§!   £3px£§T[GV33_RE_Ratio]§!   £3px£§T[GV33_NM_Ratio]§!   £3px£§T[GV33_BG_Ratio]§!   £3px£§T[GV33_NO_Ratio]§!   £3px£§T[GV33_CL_Ratio]§!  £1px££mod_pop_percentage2£\nFreedom:          §T[GV33_SF_Freedom]§!                                                                                    £3px££mod_pop_percentage2£\nIdeal:                              £1px£§Y[GV_Ideal_ResidentSize]§!  §Y[GV_Ideal_NomadSize]§!  §Y[GV43_Ideal_BurgherSize]§!                                   £1px££mod_pop_thousands_small£"
- province_tab1_poptot_b: "[GV_Class_TotalChange] k"
- province_tab1_poptot_b_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_5££5px££mtui_pop_RE_5££5px££mtui_pop_TR_5££5px££mtui_pop_BG_5££5px££mtui_pop_NO_5££5px££mtui_pop_CL_5£\nBirth:               £1px£§Y[GV33_SF_Birth]§!   £3px£§Y[GV33_RE_Birth]§!   £3px£§Y[GV33_NM_Birth]§!   £3px£§Y[GV33_BG_Birth]§!   £3px£§Y[GV33_NO_Birth]§!   £3px£§Y[GV33_CL_Birth]§!\nImmigration:     §G[GV33_SF_In]§!   £3px£§G[GV33_RE_In]§!   £3px£§G[GV33_NM_In]§!   £3px£§G[GV33_BG_In]§!   £3px£§G[GV33_NO_In]§!   £3px£§G[GV33_CL_In]§!\nEmigration:       §R[GV33_SF_Out]§!   £3px£§R[GV33_RE_Out]§!   £3px£§R[GV33_NM_Out]§!   £3px£§R[GV33_BG_Out]§!   £3px£§R[GV33_NO_Out]§!   £3px£§R[GV33_CL_Out]§!  £1px££mod_pop_thousands£\nPromoted:        £3px£§Y[GV33_SF_Promoted]§!   £3px£§Y[GV33_RE_Promoted]§!   £3px£§Y[GV33_NM_Promoted]§!   £3px£§Y[GV33_BG_Promoted]§!   £3px£§Y[GV33_NO_Promoted]§!   £3px£§Y[GV33_CL_Promoted]§!\nDemoted:         £2px£§Y[GV33_SF_Demoted]§!   £3px£§Y[GV33_RE_Demoted]§!   £3px£§Y[GV33_NM_Demoted]§!   £3px£§Y[GV33_BG_Demoted]§!   £3px£§Y[GV33_NO_Demoted]§!   £3px£§Y[GV33_CL_Demoted]§!"
- province_tab1_poptot_c: "[GV_Class_TotalWealthPC]§!¤"
- province_tab1_poptot_c_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_1££5px££mtui_pop_RE_1££5px££mtui_pop_TR_1££5px££mtui_pop_BG_1££5px££mtui_pop_NO_1££5px££mtui_pop_CL_1£\nPer person:     £3px£§G[GV_SF_WealthPP]§!  §G[GV_RE_WealthPP]§!  §G[GV_NM_WealthPP]§!  §G[GV_BG_WealthPP]§!  §G[GV_NO_WealthPP]§!  §G[GV_CL_WealthPP]§!  £1px£¤"
- province_tab1_poptot_d: "[GV_Class_TotalFillLifeC] %"
- province_tab1_poptot_d_tt: "\n£mod_classes£\n\n\n                      £mtui_pop_SF_5££5px££mtui_pop_RE_5££5px££mtui_pop_TR_5££5px££mtui_pop_BG_5££5px££mtui_pop_NO_5££5px££mtui_pop_CL_5£\n       Food:        £1px£§v[GV51_SF_FillFoodD]§!   £3px£§v[GV51_RE_FillFoodD]§!   £3px£§v[GV51_NM_FillFoodD]§!   £3px£§v[GV51_BG_FillFoodD]§!   £3px£§v[GV51_NO_FillFoodD]§!   £3px£§v[GV51_CL_FillFoodD]§!\n£mod_pop_needs£Life:          §v[GV51_SF_FillLifeD]§!   £3px£§v[GV51_RE_FillLifeD]§!   £3px£§v[GV51_NM_FillLifeD]§!   £3px£§v[GV51_BG_FillLifeD]§!   £3px£§v[GV51_NO_FillLifeD]§!   £3px£§v[GV51_CL_FillLifeD]§!  £1px££mod_pop_percentage1£\n       Comfort:   £2px£§f[GV51_SF_FillComfortD]§!   £3px£§f[GV51_RE_FillComfortD]§!   £3px£§f[GV51_NM_FillComfortD]§!   £3px£§f[GV51_BG_FillComfortD]§!   £3px£§f[GV51_NO_FillComfortD]§!   £3px£§f[GV51_CL_FillComfortD]§!\n       Luxury:     £3px£§Q[GV51_SF_FillLuxuryD]§!   £3px£§Q[GV51_RE_FillLuxuryD]§!   £3px£§Q[GV51_NM_FillLuxuryD]§!   £3px£§Q[GV51_BG_FillLuxuryD]§!   £3px£§Q[GV51_NO_FillLuxuryD]§!   £3px£§Q[GV51_CL_FillLuxuryD]§!\n       Knowledge:§u[GV51_SF_FillKnowledgeD]§!   £3px£§u[GV51_RE_FillKnowledgeD]§!   £3px£§u[GV51_NM_FillKnowledgeD]§!   £3px£§u[GV51_BG_FillKnowledgeD]§!   £3px£§u[GV51_NO_FillKnowledgeD]§!   £3px£§u[GV51_CL_FillKnowledgeD]§!"
 
  province_tab1_pol1_a: "State Reach"
  province_tab1_pol1_a_tt: "State Reach"
@@ -82,65 +42,20 @@
  CE_Explanation: "§YLand Distance§!:\nEach province increases the travel time by an amount depending on the terrain of the province. Roads can decrease the time it takes to traverse a province.\n\n§YLocal Terrain Penalty:§! §Y[GV_CE_Total_Terrain]x§!\n - Base: §Y1.0§!\n - Innate: §Y+[GV_CE_Innate]§!\n - Forest Cover: §Y+[GV_CE_Forest]§!\n - Ruggedness: §Y+[GV_CE_Rugged]§!\n - Desert: §Y+[GV_CE_Desert]§!\nForest Cover, Ruggedness and Desert are scaled by modifiers before being added to the total.\n\n§YOcean Distance§!:\nCommunications can move over water quite rapidly in good conditions. Government agents require a port at the originating province and the destination. Better ports make travel smoother and faster."
  province_tab1_pol4_b_tt: "Runner Origin: §Y[CE_RunnerOrigin_Name]§! (ID: §Y[GV_pv_prev]§!)\n§GPress the CE icon to the left to go to the runner origin province§!\n\nCommunication Efficiency: §G[GV_pv_ce]%§![RegionalCapContribution]\nMonthly Autonomy Change: §G-[GV_pv_CEauto]§!\n\n[CE_Explanation]"
 
-province_tab1_pol5_1: "£3px£§Y[Prov_TRLoy]%[GV_Prov_TRPow]%§!"
-province_tab1_pol5_1_tt: "£mod_elites_clans£\n                  Power: §Y[GVP12_Prov_TRPow]% §!([Prov_TRPowChange])\n   £estate_nomadic_tribes_icon_medium£     Loyalty:[Prov_TRLoy]£loc_loyalty£ ([Prov_TRLoyChange])"
-province_tab1_pol5_2: "£3px£§Y[Prov_BGLoy]%[GV_Prov_BGPow]%§!"
-province_tab1_pol5_2_tt: "£mod_elites_burghers£\n                  Power: §Y[GVP12_Prov_BGPow]% §!([Prov_BGPowChange])\n   £estate_city_burghers_icon_medium£     Entrenchment: §Y[GV_Prov_BGPowEntrench]% §!\n                  Loyalty:[Prov_BGLoy]£loc_loyalty£ ([Prov_BGLoyChange])"
-province_tab1_pol5_3: "£3px£§Y[Prov_NOLoy]%[GV_Prov_NOPow]%§!"
-province_tab1_pol5_3_tt: "£mod_elites_nobles£\n                  Power: §Y[GVP12_Prov_NOPow]% §!([Prov_NOPowChange])\n   £estate_greater_nobles_icon_medium£     Entrenchment: §Y[GV_Prov_NOPowEntrench]% §!\n                  Loyalty:[Prov_NOLoy]£loc_loyalty£ ([Prov_NOLoyChange])"
-province_tab1_pol5_4: "£3px£§Y[Prov_CLLoy]%[GV_Prov_CLPow]%§!"
-province_tab1_pol5_4_tt: "£mod_elites_clergy£\n                  Power: §Y[GVP12_Prov_CLPow]% §!([Prov_CLPowChange])\n   £estate_church_icon_medium£     Entrenchment: §Y[GV_Prov_CLPowEntrench]% §!\n                  Loyalty:[Prov_CLLoy]£loc_loyalty£ ([Prov_CLLoyChange])"
 
-province_tab1_eco_total_resource: "[VC_Building_Resources]/§O[GV_Building_ResourcesMax]§!\n[Building_ResourcesGrossC][GV_Building_ResourcesGross]¤"
-province_tab1_eco_total_resource_tt: "§YTotal Resources Size/Max§!\n[VC_Building_Resources]/§O[GV_Building_ResourcesMax]§!\n[Building_ResourcesGrossC] [GV_Building_ResourcesGross]¤§!"
-province_tab1_eco_total_industry: "§Y[GV_Building_Building]§!£loc_house£\n[Building_BuildingGrossC][GV_Building_BuildingGross]¤"
-province_tab1_eco_total_industry_tt: "§YTotal Industry Size\n[GV_Building_Building]§!£loc_house£\n[Building_BuildingGrossC][GV_Building_BuildingGross]¤§!"
 
-province_tab1_farmland_tt: "Select to display §fFarmland Industry§! overview\n§RYour selection will be ONLY saved on a per country basis§!"
-province_tab1_farmland_a: "[VC_Building_Agriculture]/§O[GV_Building_AgricultureMax]§!£loc_house£\n[Building_AgricultureGrossC][GV_Building_AgricultureGross]¤"
-province_tab1_farmland_a_tt: "§fFarmland Size/Max§!\n[VC_Building_Agriculture]/§O[GV_Building_AgricultureMax]§!£loc_house£\n[Building_AgricultureGrossC][GV_Building_AgricultureGross]¤§!"
 
-province_tab1_forestry_tt: "Select to display §vForestry Industry§! overview\n§RYour selection will be ONLY saved on a per country basis§!"
-province_tab1_forestry_a: "[VC_Building_Forestry]/§O[GV_Building_ForestryMax]§!£loc_house£\n[Building_ForestryGrossC][GV_Building_ForestryGross]¤"
-province_tab1_forestry_a_tt: "§vForestries Industry Size/Max§!\n[VC_Building_Forestry]/§O[GV_Building_ForestryMax]§!£loc_house£\n[Building_ForestryGrossC][GV_Building_ForestryGross]¤§!"
 
-province_tab1_mines_tt: "Select to display §kExtraction Industry§! overview\n§RYour selection will be ONLY saved on a per country basis§!"
-province_tab1_mines_a: "[VC_Building_Extraction]/§O[GV_Building_ExtractionMax]§!£loc_house£\n[Building_ExtractionGrossC][GV_Building_ExtractionGross]¤"
-province_tab1_mines_a_tt: "§kExtraction Industry Size/Max§!\n[VC_Building_Extraction]/§O[GV_Building_ExtractionMax]§!£loc_house£\n[Building_ExtractionGrossC][GV_Building_ExtractionGross]¤§!"
 
-province_tab1_fishery_tt: "Select to display §uFishery Industry§! overview\n§RYour selection will be ONLY saved on a per country basis§!"
-province_tab1_fishery_a: "[VC_Building_Fishery]/§O[GV_Building_FisheryMax]§!£loc_house£\n[Building_FisheryGrossC][GV_Building_FisheryGross]¤"
-province_tab1_fishery_a_tt: "§uFishery Size/Max§!\n[VC_Building_Fishery]/§O[GV_Building_FisheryMax]§!£loc_house£\n[Building_FisheryGrossC][GV_Building_FisheryGross]¤§!"
 
-province_tab1_industrial_tt: "Select to display §OIndustrial Property§! overview\n§RYour selection will be ONLY saved on a per country basis§!"
-province_tab1_industrial_a: "§Y[GV_Building_Industrial]§!£loc_house£\n[Building_IndustrialGrossC][GV_Building_IndustrialGross]¤"
-province_tab1_industrial_a_tt: "§OIndustry Size§!\n§Y[GV_Building_Industrial]§!£loc_house£\n[Building_IndustrialGrossC][GV_Building_IndustrialGross]¤§!"
 
-province_tab1_knowledge_tt: "Select to display §AAcademic Property§! overview\n§RYour selection will be ONLY saved on a per country basis§!"
-province_tab1_knowledge_a: "§Y[GV_Building_Academic]§!£loc_house£\n[Building_AcademicGrossC][GV_Building_AcademicGross]¤"
-province_tab1_knowledge_a_tt: "§AAcademic Size§!\n§Y[GV_Building_Academic]§!£loc_house£\n[Building_AcademicGrossC][GV_Building_AcademicGross]¤§!"
 
-province_tab1_commerce_tt: "Select to display §CCommercial Property§! overview\n§RYour selection will be ONLY saved on a per country basis§!"
-province_tab1_commerce_a: "§Y[GV_Building_Commercial]§!£loc_house£\n[Building_CommercialGrossC][GV_Building_CommercialGross]¤"
-province_tab1_commerce_a_tt: "§CCommerce Size§!\n§Y[GV_Building_Commercial]§!£loc_house£\n[Building_CommercialGrossC][GV_Building_CommercialGross]¤§!"
 
-province_tab1_eco8: "Indirect£20px£§G[GV_TaxD_Indirect]§!¤"
-province_tab1_eco8_tt: "Indirect                  §G[GV_TaxD_Indirect]§!¤\n£mod_gap_frame£\n   Fees Tax             £2px£§G[GV_TaxD_Fees]§!¤\n   Tarrifs                £2px£§G[GV_Tariff_Income]§!¤\n   Salt Excise           §G[GV_TaxD_SaltBU]§!¤\n   Substance Excise  £2px£§G[GV_TaxD_SubstancesBU]§!¤\n   Timber Excise     £3px£§G[GV_TaxD_TimberBU]§!¤\n   Alcohol Excise     £1px£§G[GV_TaxD_AlcoholBU]§!¤\n   Toll Fees            £3px£§G[GV_TaxD_TollBU]§!¤\n   Commerce Fees   £1px£§G[GV_TaxD_Commerce]§!¤\n   Special Income    £2px£§G[GV_TaxD_Special]§!¤"
 province_tab1_eco_tax: "Corruption§R[GV_TaxD_Corruption]§!¤"
 
-province_tab1_eco9: "Direct£28px£§G[GV_TaxD_Direct]§!¤"
-province_tab1_eco9_tt: "Direct                    §G[GV_TaxD_Direct]§!¤\n£mod_gap_frame£\n   Rents                  £1px£§G[GV43_TaxD_Rents]§!¤\n   Land Tax            £3px£§G[GV_TaxD_Land]§!¤\n   Property Tax       £3px£§G[GV_TaxD_PropertyBU]§!¤\n   Poll Tax              §G[GV_TaxD_Poll]§!¤\n   Chattel Tax         £2px£§G[GV_TaxD_Chattel]§!¤\n   Inheritance Tax    §G[GV_TaxD_Inheritance]§!¤\n   Property              §G[GV_TaxD_BUProperty]§!¤"
 
-province_tab1_eco10: "Tax Farm£10px£§R[GV_TaxD_Farming]§!¤"
-province_tab1_eco10_tt: "Tax Farm             £1px£§R[GV_TaxD_Farming]§!¤"
 
-province_tab1_eco11: "Corruption§R[GV_TaxD_Corruption]§!¤"
-province_tab1_eco11_tt: "Corruption           §R[GV_TaxD_Corruption]§!¤"
 
-province_tab1_mil1: "Potential      £2px£[GV_Class_MP]"
-province_tab1_mil1_tt: "Potential provincal fighting age men is §G[GVP13_Class_MP]K§!"
-province_tab1_mil2: "Target          £1px£[GV_Class_BudgetedMP]"
-province_tab1_mil2_tt: "Manpower target to maintain and recruit by the various elite factions is §G[GVP13_Class_BudgetedMP]K§!"
 
 provinceview_tab2_population_title: "Population"
 provinceview_tab2_population_title_tt: ""
@@ -913,89 +828,41 @@ Disp_SkillCap_57: "[GV_SkillCapIndu57]"
 Disp_SkillCap_58: "[GV_SkillCapIndu58]"
 Disp_SkillCap_59: "[GV_SkillCapIndu59]"
 
-provinceview_tab4_state_peasants: "[TaxD_SF_BU_prov]"
 
 provinceview_tab4_state_peasants_tt: "\nFees            §G[GV_TaxD_SFFees]§!¤\nRents          £2px£§G[GV43_TaxD_SFRents]§!¤\nSerfdom      £2px£§G[GV43_TaxD_SFSurplusBU]§!¤\nPoll            £2px£§G[GV_TaxD_SFPoll]§!¤\nExcises        £1px£§G[GV_TaxD_SFExciseBU]§!¤\nLand           £1px£§G[GV_TaxD_SFLand]§!¤\nProperty      £1px£§G[GV_TaxD_SFPropertyBU]§!¤\nChattel        §G[GV_TaxD_SFChattel]§!¤\nInheritance  £2px£§G[GV_TaxD_SFInheritance]§!¤\n\nTotal          £3px£§G[GV_TaxD_SF_BU]§!¤\n£mod_gap_frame£"
 
-provinceview_tab4_state_nomads: "[TaxD_TR_BU_prov]"
 provinceview_tab4_state_nomads_tt: "\nTributes      £2px£§G[GV_TaxD_TR]§!¤\n\nTotal          £3px£§G[GV_TaxD_TR_BU]§!¤\n£mod_gap_frame£"
 
-provinceview_tab4_state_residents: "[TaxD_RE_BU_prov]"
 provinceview_tab4_state_residents_tt: "\nFees            §G[GV_TaxD_REFees]§!¤\nRents          £2px£§G[GV43_TaxD_RERents]§!¤\nPoll            £2px£§G[GV_TaxD_REPoll]§!¤\nExcises        £1px£§G[GV_TaxD_REExciseBU]§!¤\nProperty      £1px£§G[GV_TaxD_REPropertyBU]§!¤\nChattel        §G[GV_TaxD_REChattel]§!¤\nInheritance  £2px£§G[GV_TaxD_REInheritance]§!¤\n\nTotal          £3px£§G[GV_TaxD_RE_BU]§!¤\n£mod_gap_frame£"
 
-provinceview_tab4_state_nobles: "[TaxD_NO_BU_prov]"
 provinceview_tab4_state_nobles_tt: "\nFees            §G[GV_TaxD_NOFees]§!¤\nObligation   £1px£§G[GV_TaxD_ObligationsNO]§!¤\n§lTributes§!      £2px£§G[GV_TaxD_ObligationsTR]§!¤\nPoll            £2px£§G[GV_TaxD_NOPoll]§!¤\nLand           £1px£§G[GV_TaxD_NOLand]§!¤\nExcises        £1px£§G[GV_TaxD_NOExciseBU]§!¤\nProperty      £1px£§G[GV_TaxD_NOPropertyBU]§!¤\nChattel        §G[GV_TaxD_NOChattel]§!¤\nInheritance  £2px£§G[GV_TaxD_NOInheritance]§!¤\n\nTotal          £3px£§G[GV_TaxD_NO_BU]§!¤\n£mod_gap_frame£"
 
-provinceview_tab4_state_clergy: "[TaxD_CL_BU_prov]"
 provinceview_tab4_state_clergy_tt: "\nFees            §G[GV_TaxD_CLFees]§!¤\nObligation   £1px£§G[GV_TaxD_ObligationsCL]§!¤\nPoll            £2px£§G[GV_TaxD_CLPoll]§!¤\nLand           £1px£§G[GV_TaxD_CLLand]§!¤\nExcises        £1px£§G[GV_TaxD_CLExciseBU]§!¤\nProperty      £1px£§G[GV_TaxD_CLPropertyBU]§!¤\nChattel        §G[GV_TaxD_CLChattel]§!¤\nInheritance  £2px£§G[GV_TaxD_CLInheritance]§!¤\n\nTotal          £3px£§G[GV_TaxD_CL_BU]§!¤\n£mod_gap_frame£"
 
-provinceview_tab4_state_burghers: "[TaxD_BG_BU_prov]"
 provinceview_tab4_state_burghers_tt: "\nFees            §G[GV_TaxD_BGFees]§!¤\nCommerce  £3px£§G[GV43_TaxD_BGCommerce]§!¤\nRents          £2px£§G[GV43_TaxD_BGRents]§!¤\nObligation   £1px£§G[GV_TaxD_ObligationsBG]§!¤\nPoll            £2px£§G[GV_TaxD_BGPoll]§!¤\nLand           £1px£§G[GV_TaxD_BGLand]§!¤\nExcises        £1px£§G[GV_TaxD_BGExciseBU]§!¤\nProperty      £1px£§G[GV_TaxD_BGPropertyBU]§!¤\nChattel        §G[GV_TaxD_BGChattel]§!¤\nInheritance  £2px£§G[GV_TaxD_BGInheritance]§!¤\n\nTotal          £3px£§G[GV_TaxD_BG_BU]§!¤\n£mod_gap_frame£"
 
-provinceview_tab4_state_bureaucracy: "[mtui_pv_bu_TaxD_Indirect][mtui_pv_bu_TaxD_Direct][mtui_pv_bu_TaxD_Revenue][mtui_pv_bu_TaxD_Farming][mtui_pv_bu_TaxD_Corruption][mtui_pv_bu_TaxD_Total][mtui_pv_bu_Tariff_Income][mtui_pv_bu_TaxD_TimberBU][mtui_pv_bu_TaxD_AlcoholBU][mtui_pv_bu_TaxD_TollBU][Misc_BUDole_prov][Misc_BUInfra_prov][TaxD_Teuton_prov][TaxD_Knights_prov][TaxD_PostFees_prov][TaxD_Emperor_prov]"
 
 provinceview_tab4_state_bureaucracy_tt: "Indirect                  §G[GV_TaxD_Indirect]§!¤\n£mod_gap_frame£\n   Fees Tax             £2px£§G[GV_TaxD_Fees]§!¤\n   Obligations         £3px£§G[GV43_TaxD_Obligations]§!¤\n   §lTributes§!              £1px£§G[GV_TaxD_ObligationsTR]§!¤\n   Tarrifs                £2px£§G[GV_Tariff_Income]§!¤\n   Salt Excise           §G[GV_TaxD_SaltBU]§!¤\n   Substance Excise  £2px£§G[GV_TaxD_SubstancesBU]§!¤\n   Timber Excise     £3px£§G[GV_TaxD_TimberBU]§!¤\n   Alcohol Excise     £1px£§G[GV_TaxD_AlcoholBU]§!¤\n   Toll Fees            £3px£§G[GV_TaxD_TollBU]§!¤\n   Commerce Fees   £1px£§G[GV_TaxD_Commerce]§!¤\n   Special Income    £2px£§G[GV_TaxD_Special]§!¤\n\nDirect                    §G[GV_TaxD_Direct]§!¤\n£mod_gap_frame£\n   Rents                  £1px£§G[GV43_TaxD_Rents]§!¤\n   Land Tax            £3px£§G[GV_TaxD_Land]§!¤\n   Property Tax       £3px£§G[GV_TaxD_PropertyBU]§!¤\n   Poll Tax              §G[GV_TaxD_Poll]§!¤\n   Chattel Tax         £2px£§G[GV_TaxD_Chattel]§!¤\n   Inheritance Tax    §G[GV_TaxD_Inheritance]§!¤\n   Property              §G[GV_TaxD_BUProperty]§!¤\n\nRevenue                 £1px£§G[GV_TaxD_Revenue]§!¤\n£mod_gap_frame£\n\nTax Farm               £1px£§R[GV_TaxD_Farming]§!¤\nCorruption             £1px£§R[GV_TaxD_Corruption]§!¤\n\nTotal                     £2px£§G[GV_TaxD_Total]§!¤\n£mod_gap_frame£\n"
 
-provinceview_tab4_state_bureaucracy_1: "§R[GV_BU_PropertyMisc]§!¤"
-provinceview_tab4_state_bureaucracy_1_tt: "Total Property Expenses: §R[GV_BU_PropertyMisc]§!¤"
 
-provinceview_tab4_state_bureaucracy_2: "§R[GV_BU_SpendAgriculture]¤§!\n§R[GV_BU_SpendFishery]¤§!\n§R[GV_BU_SpendForestry]¤§!\n§R[GV_BU_SpendExtraction]¤§!"
-provinceview_tab4_state_bureaucracy_2_tt: "Agriculture Property Expenses:   £1px£§R[GV_BU_SpendAgriculture]¤§!\nFishery Property Expenses:        £3px£§R[GV_BU_SpendFishery]¤§!\nForestery Property Expenses:      §R[GV_BU_SpendForestry]¤§!\nExtraction Property Expenses:    £3px£§R[GV_BU_SpendExtraction]¤§!"
 
-provinceview_tab4_state_bureaucracy_3: "§R[GV_BU_SpendIndustrial]¤§!\n§R[GV_BU_SpendAcademic]¤§!\n§R[GV_BU_SpendCommercial]¤§!"
-provinceview_tab4_state_bureaucracy_3_tt: "Industrial Property Expenses:     £2px£§R[GV_BU_SpendIndustrial]¤§!\nAcademic Property Expenses:     £1px£§R[GV_BU_SpendAcademic]¤§!\n Commerce Property Expenses:  £2px£§R[GV_BU_SpendCommercial]¤§!"
 
-provinceview_tab4_state_bureaucracy_4: "£1px£[Prov_BULoyCol]\n[Prov_BULoyChangeCol]\n£1px£§Y[GV_Prov_BUPow]%§!\n   £2px£[Tax_EfficUniCol]"
-provinceview_tab4_state_bureaucracy_4_tt: "Provincial Corruption:  £2px£[Prov_BULoyCol]\nLast Corruption Change:  [Prov_BULoyChangeCol]\nState Reach:                 £1px£§Y[GV_Prov_BUPow]%§!\nTax Efficiency:             £2px£[Tax_EfficUniCol]"
 
-provinceview_tab4_state_bureaucracy_5: "\n[Admin_EfficUniCol]\n[Admin_BaseUniCol]\n[Admin_HireCol]\n[Admin_WageCol]\n§R[GV_Admin_CostUni]§!¤"
 provinceview_tab4_state_bureaucracy_5_tt: "\nEffectiveness:               £3px£[Admin_EfficUniCol]\nTax System:                 £2px£[Admin_BaseUniCol]\nCoverage:                    £2px£[Admin_HireCol]\nWage Sufficiency:         £1px£[Admin_WageCol]\nWage Expenses:            §R[GV_Admin_CostUni]§!¤"
 
-provinceview_tab5_military_na_1: "Recruit Target   £1px£§Y=[GV_BU_BudgetedMP]k§! \n                       £1px£§G+[GV_BU_MPBuildSize]k§! \nCurrent Size     £3px£§Y=[GV_BU_MPCur]k§! \n                       £3px£§R-[GV_BU_MPDisband]k§!"
-provinceview_tab5_military_na_1_tt: "National army: men raised in this province by the state, paid from the military budget. Top: recruitment target and men still to be recruited; bottom: current size and men about to be disbanded (thousands)."
-provinceview_tab5_military_na_2: " Manpower Breakdown\n     [GV_BU_MPSFCur]k  §G+[GV_BU_MPSFBuildSize]k§!\n     [GV_BU_MPRECur]k  §G+[GV_BU_MPREBuildSize]k§!\n     [GV_BU_MPNOCur]k  §G+[GV_BU_MPNOBuildSize]k§!\n     [GV_BU_MPBGCur]k  §G+[GV_BU_MPBGBuildSize]k§!\n     [GV_BU_MPCLCur]k  §G+[GV_BU_MPCLBuildSize]k§!\n     [GV_BU_MPSpecialCur]k  §G+[GV_BU_MPSpecialBuildSize]k§!"
-provinceview_tab5_military_na_2_tt: "Manpower Breakdown\n     [GV_BU_MPSFCur]k  §G+[GV_BU_MPSFBuildSize]k§!\n     [GV_BU_MPRECur]k  §G+[GV_BU_MPREBuildSize]k§!\n     [GV_BU_MPNOCur]k  §G+[GV_BU_MPNOBuildSize]k§!\n     [GV_BU_MPBGCur]k  §G+[GV_BU_MPBGBuildSize]k§!\n     [GV_BU_MPCLCur]k  §G+[GV_BU_MPCLBuildSize]k§!\n     [GV_BU_MPSpecialCur]k  §G+[GV_BU_MPSpecialBuildSize]k§!"
-provinceview_tab5_military_na_3: "    §GSpending§!§R[GV_BU_SpendMP]§!¤\nTraining        §R[GV_BU_SpendMPMaint]§!¤\nRecruitment  £2px£§R[GV_BU_SpendMPBuild]§!¤\nVolunteers    £3px£§R[GV_Tax_CostLevyVolunt]§! \nConscription £2px£§R[GV_Tax_CostLevyDraft]§! \nRealm Levies §R[GV_Tax_CostLevyFeudal]§! "
-provinceview_tab5_military_na_3_tt: "What this force cost last year: training (upkeep of the men under arms) and recruitment, and the cost of volunteers, conscripts and realm levies."
 
-provinceview_tab5_military_nl_1: "Recruit Target   £1px£§Y=[GV_NO_BudgetedMP]k§! \n                       £1px£§G+[GV_NO_MPBuildSize]k§! \nCurrent Size     £3px£§Y=[GV_NO_MPCur]k§! \n                       £3px£§R-[GV_NO_MPDisband]k§!"
-provinceview_tab5_military_nl_1_tt: "Noble levy: men raised in this province by the nobles, as part of their obligations. Top: recruitment target and men still to be recruited; bottom: current size and men about to be disbanded (thousands)."
-provinceview_tab5_military_nl_2: " Manpower Breakdown\n     [GV_NO_MPSFCur]k  §G+[GV_NO_MPSFBuildSize]k§!\n     [GV_NO_MPNOCur]k  §G+[GV_NO_MPNOBuildSize]k§!\n     [GV_NO_MPSpecialCur]k  §G+[GV_NO_MPSpecialBuildSize]k§!"
-provinceview_tab5_military_nl_2_tt: "Manpower Breakdown\n     [GV_NO_MPSFCur]k  §G+[GV_NO_MPSFBuildSize]k§!\n     [GV_NO_MPNOCur]k  §G+[GV_NO_MPNOBuildSize]k§!"
-provinceview_tab5_military_nl_3: "    §GSpending§!§R[GV_NO_SpendMP]§!¤\nTraining        §R[GV_NO_SpendMPMaint]§!¤\nRecruitment  £2px£§R[GV_NO_SpendMPBuild]§!¤\nNoble Levies £1px£§R[GV_Tax_CostLevyNoble]§!"
-provinceview_tab5_military_nl_3_tt: "What this force cost last year: training (upkeep of the men under arms) and recruitment, and the cost of volunteers, conscripts and realm levies."
 
-provinceview_tab5_military_cm_1: "Recruit Target   £1px£§Y=[GV_BG_BudgetedMP]k§! \n                       £1px£§G+[GV_BG_MPBuildSize]k§! \nCurrent Size     £3px£§Y=[GV_BG_MPCur]k§! \n                       £3px£§R-[GV_BG_MPDisband]k§!"
-provinceview_tab5_military_cm_1_tt: "Citizen militia: men raised in this province by the burghers of the towns. Top: recruitment target and men still to be recruited; bottom: current size and men about to be disbanded (thousands)."
-provinceview_tab5_military_cm_2: " Manpower Breakdown\n     [GV_BG_MPRECur]k  §G+[GV_BG_MPREBuildSize]k§!\n     [GV_BG_MPBGCur]k  §G+[GV_BG_MPBGBuildSize]k§!\n     [GV_NO_MPSpecialCur]k  §G+[GV_NO_MPSpecialBuildSize]k§!"
-provinceview_tab5_military_cm_2_tt: "Manpower Breakdown\n     [GV_BG_MPRECur]k  §G+[GV_BG_MPREBuildSize]k§!\n     [GV_BG_MPBGCur]k  §G+[GV_BG_MPBGBuildSize]k§!"
-provinceview_tab5_military_cm_3: "    §GSpending§!§R[GV_BG_SpendMP]§!¤\nTraining        §R[GV_BG_SpendMPMaint]§!¤\nRecruitment  £2px£§R[GV_BG_SpendMPBuild]§!¤\nCitizen Serv.. §R[GV_Tax_CostLevyUrban]§! "
-provinceview_tab5_military_cm_3_tt: "What this force cost last year: training (upkeep of the men under arms) and recruitment, and the cost of volunteers, conscripts and realm levies."
 
-provinceview_tab5_military_ch_1: "Recruit Target   £1px£§Y=[GV_TR_BudgetedMP]k§! \n                       £1px£§G+[GV_TR_MPBuildSize]k§! \nCurrent Size     £3px£§Y=[GV_TR_MPCur]k§! \n                       £3px£§R-[GV_TR_MPDisband]k§!"
-provinceview_tab5_military_ch_1_tt: "Clan host: men raised in this province by the clans. Top: recruitment target and men still to be recruited; bottom: current size and men about to be disbanded (thousands)."
-provinceview_tab5_military_ch_2: " Manpower Breakdown\n     [GV_TR_MPSFCur]k  §G+[GV_TR_MPSFBuildSize]k§!\n     [GV_TR_MPRECur]k  §G+[GV_TR_MPREBuildSize]k§!\n     [GV_TR_MPNOCur]k  §G+[GV_TR_MPNOBuildSize]k§!\n     [GV_NO_MPSpecialCur]k  §G+[GV_NO_MPSpecialBuildSize]k§!"
-provinceview_tab5_military_ch_2_tt: "Where the men come from, by class (current men and recruits on the way): peasants, residents, nobles, burghers, clergy and special troops, as far as this force recruits them."
-provinceview_tab5_military_ch_3: "    §GSpending§!§R[GV_TR_SpendMP]§!¤\nTraining        §R[GV_TR_SpendMPMaint]§!¤\nRecruitment  £2px£§R[GV_TR_SpendMPBuild]§!¤\nClan Host     £1px£§R[GV_Tax_CostLevyHorde]§!"
-provinceview_tab5_military_ch_3_tt: "What this force cost last year: training (upkeep of the men under arms) and recruitment, and the cost of volunteers, conscripts and realm levies."
 
-provinceview_tab5_military_navy: "Fuel:             §T[This.GV_Mil_Navy5]§!£5px££loc_trade£\nMilitary:        §T[This.GV_Mil_Navy22]§!£5px££loc_trade£\nNaval:           §T[This.GV_Mil_Navy23]§!£5px££loc_trade£\nIndustrial:      §T[This.GV_Mil_Navy24]§!£5px££loc_trade£"
-provinceview_tab5_military_navy_tt: "Navy upkeep: the goods the ships based here consume each year (fuel, military, naval and industrial goods), in units of goods. They are bought on the local market like any other demand."
 mtui_mil_mana: "Cost of levies: §R[GV_Tax_CostMil]§! £mil£"
 mtui_mil_mana_tt: "Military power this province cost at the last January census: its levies at the rates then, and any state edict in force here. It is worked out again each January.\n[Tax_CostMilS][Edict_Mil_Cost]\n[Tax_CostMilObligations][Tax_CostMilService]"
 
-provinceview_tab5_military_goods: "Food         £1px£§R[This.GV_Mil_Maint1]§!£loc_trade£ §T[This.GV_Mil_Build1]§!£loc_trade£\nSalt           £1px£§R[This.GV_Mil_Maint2]§!£loc_trade£ §T[This.GV_Mil_Build2]§!£loc_trade£\nFuel          £1px£§R[This.GV_Mil_Maint5]§!£loc_trade£ §T[This.GV_Mil_Build5]§!£loc_trade£\nConsumer £4px£§R[This.GV_Mil_Maint21]§!£loc_trade£ §T[This.GV_Mil_Build21]§!£loc_trade£\nMilitary     §R[This.GV_Mil_Maint22]§!£loc_trade£ §T[This.GV_Mil_Build22]§!£loc_trade£\nIndustrial   §R[This.GV_Mil_Maint24]§!£loc_trade£ §T[This.GV_Mil_Build24]§!£loc_trade£\nKnowledge §R[This.GV_Mil_Maint41]§!£loc_trade£ §T[This.GV_Mil_Build41]§!£loc_trade£"
-provinceview_tab5_military_goods_tt: "Army goods, in units of goods per year. §RUpkeep§!: what the men raised here consume while under arms (food, salt, fuel, consumer, military, industrial and knowledge goods). §TRecruits§!: what it takes to equip the men being recruited here this year. Both are bought on the local market."
 
 tab2_button_strip_tt: "§YPopulation§!"
 tab3_button_strip_tt: "§YProperty & Industry§!"
 tab4_button_strip_tt: "§YState Economics§!"
 tab5_button_strip_tt: "§YProvince Military§!"
 
-provinceview_tab5_military_na_hide: ""
-provinceview_tab5_military_nl_hide: ""
-provinceview_tab5_military_cm_hide: ""
-provinceview_tab5_military_ch_hide: ""
  tab2_food_life_food_tt:0 "§YFood§!"
  tab2_food_life_salt_tt:0 "§YSalt§!"
  tab2_food_life_fiber_tt:0 "§YFibre§!"

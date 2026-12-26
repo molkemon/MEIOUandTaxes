@@ -152,8 +152,6 @@ custom_text_box = { name = provinceview_tab11_inc potential = { FROM = { has_cou
 custom_button = { name = provinceview_tab11_inc potential = { always = no } effect = { } }
 custom_text_box = { name = provinceview_tab11_inc_l potential = { FROM = { has_country_flag = selected_tab11 } has_province_flag = TN_SectorCent } }
 custom_button = { name = provinceview_tab11_inc_l potential = { always = no } effect = { } }
-custom_text_box = { name = provinceview_tab11_help potential = { FROM = { has_country_flag = selected_tab11 } has_province_flag = TN_SectorCent } }
-custom_button = { name = provinceview_tab11_help potential = { always = no } effect = { } }
 custom_text_box = { name = provinceview_tab11_pick potential = { FROM = { has_country_flag = selected_tab11 NOT = { check_key = { lhs = ProvTrade_SelGood value = 1 } } } has_province_flag = TN_SectorCent } }
 custom_button = { name = provinceview_tab11_pick potential = { always = no } effect = { } }
 custom_text_box = { name = provinceview_tab11_label_1 potential = { FROM = { has_country_flag = selected_tab11 } has_province_flag = TN_SectorCent } }
