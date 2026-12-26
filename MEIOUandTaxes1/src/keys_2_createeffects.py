@@ -686,6 +686,31 @@ def gen_extra(dct, extra, loc_out, locc_out):
     with open(locc_out, 'a', newline='\n') as f:
         f.write(''.join(blocks))
 
+def gen_shares(dct, path, out):
+    """shares.txt: '<name> = <key> [- <key>] / <key> [+ <key> ...]' -> trigger Share_<name> = { at = 4.5 of = 20 }:
+    the share is at least 4.5 / 20 (bars in the interface: no key needed for every share)"""
+    def load(var, keys):
+        text = '\t\texport_to_variable = { which = %s value = religion }\n\t\tsubtract_variable = { which = %s which = %s }\n' % (var, var, var)
+        for op, key in keys:
+            text += '\t\t%s = { which = %s which = %s }\n' % (op, var, dct[key][0])
+        return text
+    text = ''
+    with open(path) as f:
+        for line in f:
+            line = line.split('#')[0].strip()
+            if not line:
+                continue
+            name, share = [x.strip() for x in line.split('=')]
+            part, whole = [x.split() for x in share.split('/')]
+            part = [('change_variable', part[0])] + [('subtract_variable', k) for k in part[2::2]]
+            whole = [('change_variable', k) for k in whole[::2]]
+            text += 'Share_%s = { # %s\n\tvariable_arithmetic_trigger = {\n' % (name, share)
+            text += load('share_part', part) + '\t\tmultiply_variable = { which = share_part value = $of$ }\n'
+            text += load('share_whole', whole) + '\t\tmultiply_variable = { which = share_whole value = $at$ }\n'
+            text += '\t\tcheck_variable = { which = share_part which = share_whole }\n\t}\n}\n'
+    with open(out, 'w', newline='\n') as f:
+        f.write(comment + text)
+
 if __name__ == "__main__":
     os.chdir(os.path.dirname(__file__))
     
@@ -709,6 +734,8 @@ if __name__ == "__main__":
     gen_loc(loc, tmplt_loc, tmpltH1_loc, tmpltH2_loc, tmpltN_loc, dct, os.path.join('localisation', '00-locs_l_english.yml'), encoding='utf-8-sig')
     gen_customloc(locc, tmpltA_locc, tmpltB_locc, tmplt1_locc, tmplt1H_locc, tmplt2_locc, tmplt2H_locc, tmpltN_locc, dct, os.path.join('customizable_localization', '00-locs.txt'))
     gen_extra(dct, extra, os.path.join('localisation', '00-locs_l_english.yml'), os.path.join('customizable_localization', '00-locs.txt'))
+
+    gen_shares(dct, 'shares.txt', os.path.join('common', 'scripted_triggers', '00-shares.txt'))
 
     string = ''
 

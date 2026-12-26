@@ -112,7 +112,7 @@ CL_Birth 4:3 3:3
 Class_RuralBirth
 Class_UrbanBirth
 Class_NotablesBirth
-Class_TotalBirth 4:3
+Class_TotalBirth 4:3 +1:3
 MN_S0
 MN_S0Notables
 MN_S1
@@ -140,11 +140,11 @@ MN_S5Urban
 Class_RuralOut
 Class_UrbanOut
 Class_NotablesOut
-Class_TotalOut 4:3
+Class_TotalOut 4:3 +1:3
 Class_RuralIn
 Class_UrbanIn
 Class_NotablesIn
-Class_TotalIn 4:3
+Class_TotalIn 4:3 +1:3
 Class_PR - 4:3
 Class_PNM - 4:3
 Class_PUL - 4:3
@@ -169,17 +169,17 @@ LT_IncomeProd 4:3
 BU_Income - 4:3
 Class_MP 4:3 +1:3
 SF_MPPerc
-SF_MP - 4:3
+SF_MP - 4:3 +1:3
 NM_MPPerc
 NM_MP - 4:3
 RE_MPPerc
-RE_MP - 4:3
+RE_MP - 4:3 +1:3
 NO_MPPerc
-NO_MP - 4:3
+NO_MP - 4:3 +1:3
 BG_MPPerc
-BG_MP - 4:3
+BG_MP - 4:3 +1:3
 CL_MPPerc
-CL_MP - 4:3
+CL_MP - 4:3 +1:3
 NO_Dmnd
 BG_Dmnd
 CL_Dmnd
@@ -487,41 +487,41 @@ RE_SpendTax 4:3
 NO_SpendTax 4:3
 BG_SpendTax 4:3
 CL_SpendTax 4:3
-SF_MPTax 4:3
+SF_MPTax 4:3 +1:3
 NM_MPTax 4:3
-RE_MPTax 4:3
-NO_MPTax 4:3
-BG_MPTax 4:3
-CL_MPTax 4:3
+RE_MPTax 4:3 +1:3
+NO_MPTax 4:3 +1:3
+BG_MPTax 4:3 +1:3
+CL_MPTax 4:3 +1:3
 centralization_decentralization
 settlement_score_progress_preset
-Prov_NOPow 3:2 4:2:3 +1:2
-Prov_NOPowRest
-Prov_NOPowChange
-Prov_NOLoy 3:2
+Prov_NOPow 3:2 4:2:3 +1:2 +1:1
+Prov_NOPowRest - +1:2
+Prov_NOPowChange - +1:2
+Prov_NOLoy 3:2 +1:2 +1:1
 Prov_NOLoyChange
-Prov_BGPow 3:2 4:2:3 +1:2
-Prov_BGPowRest
-Prov_BGPowChange
-Prov_BGLoy 3:2
+Prov_BGPow 3:2 4:2:3 +1:2 +1:1
+Prov_BGPowRest - +1:2
+Prov_BGPowChange - +1:2
+Prov_BGLoy 3:2 +1:2 +1:1
 Prov_BGLoyChange
-Prov_CLPow 3:2 4:2:3 +1:2
-Prov_CLPowRest
-Prov_CLPowChange
-Prov_CLLoy 3:2
+Prov_CLPow 3:2 4:2:3 +1:2 +1:1
+Prov_CLPowRest - +1:2
+Prov_CLPowChange - +1:2
+Prov_CLLoy 3:2 +1:2 +1:1
 Prov_CLLoyChange
-Prov_TRPow 3:2 4:2:3 +1:2
+Prov_TRPow 3:2 4:2:3 +1:2 +1:1
 Prov_TRPowRest
 Prov_TRPowChange
-Prov_TRLoy 3:2
-Prov_TRLoyChange
+Prov_TRLoy 3:2 +1:2 +1:1
+Prov_TRLoyChange - +1:2
 Prov_TRPowCap
 Prov_BUPow - 4:3
 Prov_BUPowRest
 Prov_BUPowChange
 Prov_BUPowInv
-Prov_BULoy
-Prov_BULoyChange
+Prov_BULoy - +1:2 +1:1
+Prov_BULoyChange - +1:2 +1:1
 NO_IncomeTax - 4:3
 BG_IncomeTax - 4:3
 CL_IncomeTax - 4:3
@@ -637,9 +637,9 @@ MN_S4NotP
 MN_S5RurP
 MN_S5UrbP
 MN_S5NotP
-NO_IncomeCrpt 4:3
-BG_IncomeCrpt 4:3
-CL_IncomeCrpt 4:3
+NO_IncomeCrpt 4:3 +1:1 +1:3
+BG_IncomeCrpt 4:3 +1:3 +1:1
+CL_IncomeCrpt 4:3 +1:3 +1:1
 Class_ArmyNO
 Class_ArmyBG
 Class_ArmyTR
@@ -662,18 +662,18 @@ MN_S3TotP
 MN_S4TotP
 MN_S5TotP
 Class_Layer
-SF_SpendTaxR 4:1 4:1:3
+SF_SpendTaxR 4:1 4:1:3 +1:0 +1:1
 NM_SpendTaxR 4:1 4:1:3
-RE_SpendTaxR 4:1 4:1:3
-NO_SpendTaxR 4:1 4:1:3
-BG_SpendTaxR 4:1 4:1:3
-CL_SpendTaxR 4:1 4:1:3
-SF_MPTaxR 4:1 4:1:3
+RE_SpendTaxR 4:1 4:1:3 +1:0 +1:1
+NO_SpendTaxR 4:1 4:1:3 +1:0 +1:1
+BG_SpendTaxR 4:1 4:1:3 +1:0 +1:1
+CL_SpendTaxR 4:1 4:1:3 +1:0 +1:1
+SF_MPTaxR 4:1 4:1:3 +1:0 +1:1
 NM_MPTaxR 4:1 4:1:3
-RE_MPTaxR 4:1 4:1:3
-NO_MPTaxR 4:1 4:1:3
-BG_MPTaxR 4:1 4:1:3
-CL_MPTaxR 4:1 4:1:3
+RE_MPTaxR 4:1 4:1:3 +1:0 +1:1
+NO_MPTaxR 4:1 4:1:3 +1:0 +1:1
+BG_MPTaxR 4:1 4:1:3 +1:0 +1:1
+CL_MPTaxR 4:1 4:1:3 +1:0 +1:1
 Loot_WealthSpent
 Loot_WealthLost - 4:3
 Culture_Progress - 4:3
@@ -1162,9 +1162,9 @@ Tax_BGIncome
 Tax_CLIncome
 Tax_TRIncome
 Class_ArmyBU
-Prod_FillR
+Prod_FillR - +1:1
 Prod_FillNM
-Prod_FillUL
+Prod_FillUL - +1:1
 Prod_FillNO
 Prod_FillBG
 Prod_FillLT
@@ -2355,17 +2355,17 @@ BG_Fishery6
 CL_Fishery6
 BU_Fishery6
 Building_FisheryTotal
-TaxD_Total 4:3 +1:3
+TaxD_Total 4:3 +1:3 +1:1
 TaxD_SF
 TaxD_SFPoll 4:3 +1:3
-TaxD_SFExciseBU 4:3
+TaxD_SFExciseBU 4:3 +1:3
 TaxD_SFLand 4:3 +1:3
 TaxD_SFPropertyBU 4:3 +1:3
 TaxD_SFChattel 4:3 +1:3
 TaxD_SFInheritance 4:3 +1:3
 TaxD_RE 4:3
 TaxD_REPoll 4:3 +1:3
-TaxD_REExciseBU 4:3
+TaxD_REExciseBU 4:3 +1:3
 TaxD_RELand 4:3 +1:3
 TaxD_REPropertyBU 4:3 +1:3
 TaxD_REChattel 4:3 +1:3
@@ -2373,7 +2373,7 @@ TaxD_REInheritance 4:3 +1:3
 TaxD_NO 4:3
 TaxD_NOObligations 4:3
 TaxD_NOPoll 4:3 +1:3
-TaxD_NOExciseBU 4:3
+TaxD_NOExciseBU 4:3 +1:3
 TaxD_NOLand 4:3 +1:3
 TaxD_NOPropertyBU 4:3 +1:3
 TaxD_NOChattel 4:3 +1:3
@@ -2381,8 +2381,8 @@ TaxD_NOInheritance 4:3 +1:3
 TaxD_BG 4:3
 TaxD_BGObligations 4:3
 TaxD_BGPoll 4:3 +1:3
-TaxD_BGFees 4:3
-TaxD_BGExciseBU 4:3
+TaxD_BGFees 4:3 +1:3
+TaxD_BGExciseBU 4:3 +1:3
 TaxD_BGLand 4:3 +1:3
 TaxD_BGPropertyBU 4:3 +1:3
 TaxD_BGChattel 4:3 +1:3
@@ -2390,30 +2390,30 @@ TaxD_BGInheritance 4:3 +1:3
 TaxD_CL 4:3
 TaxD_CLObligations 4:3
 TaxD_CLPoll 4:3 +1:3
-TaxD_CLExciseBU 4:3
+TaxD_CLExciseBU 4:3 +1:3
 TaxD_CLLand 4:3 +1:3
 TaxD_CLPropertyBU 4:3 +1:3
 TaxD_CLChattel 4:3 +1:3
 TaxD_CLInheritance 4:3 +1:3
 TaxD_TR 4:3
 TaxD_Industry 4:3
-TaxD_BUProperty 4:3
-TaxD_SFFees 4:3
-TaxD_REFees 4:3
-TaxD_NOFees 4:3
-TaxD_CLFees 4:3
-TaxD_Revenue 4:3
-TaxD_Corruption 4:3
+TaxD_BUProperty 4:3 +1:3
+TaxD_SFFees 4:3 +1:3
+TaxD_REFees 4:3 +1:3
+TaxD_NOFees 4:3 +1:3
+TaxD_CLFees 4:3 +1:3
+TaxD_Revenue 4:3 +1:3
+TaxD_Corruption 4:3 +1:3 +1:1
 Admin_DemandUni - 4:3
 Admin_DemandDir
 Admin_DemandInd
-Admin_CostUni - 4:3
+Admin_CostUni - 4:3 +1:3
 Admin_Wage - 4:3
 Admin_Hire
 Admin_SupplyUni - 4:3
 Admin_SupplyRestUni
 Admin_SupplyChangeUni
-Admin_EfficUni - 4:3
+Admin_EfficUni - 4:3 +1:1 +1:3
 ProvTrade_SoldProv7
 Atlas_NMUnitsAgriculture
 tv_owned_provinces_in_state_in_progress
@@ -2522,7 +2522,7 @@ ProdU_Spend
 ProdE_Spend
 ProdT_ProfitPerc
 ProdR_ProfitPerc
-ProdU_ProfitPerc
+ProdU_ProfitPerc - +1:1
 ProdE_ProfitPerc
 Prod_S0SpendDisp
 Prod_S1SpendDisp
@@ -3825,7 +3825,7 @@ Tariff_Rate23
 Tariff_Rate24
 Tariff_Rate25
 Tariff_Rate41
-Tariff_Income 4:3
+Tariff_Income 4:3 +1:3
 UI_SelectScope
 TN_SectorTV
 SF_IncomeAgriculture
@@ -4108,7 +4108,7 @@ Building_Total
 Atlas_NMUnitsFishery
 Atlas_NMUnitsCommercial
 Atlas_NMUnitsIndustrial
-Building_ResourcesGross
+Building_ResourcesGross - +1:3
 Building_BuildingGross
 Building_ResourcesIncome
 Building_BuildingIncome
@@ -4117,9 +4117,9 @@ Building_BuildingSpend
 Building_AgricultureGross
 Building_ForestryGross
 Building_ExtractionGross
-Building_CommercialGross
-Building_IndustrialGross
-Building_AcademicGross
+Building_CommercialGross - +1:3
+Building_IndustrialGross - +1:3 +1:1
+Building_AcademicGross - +1:3
 Building_FisheryGross
 Building_AgricultureIncomeAverage
 Building_ForestryIncomeAverage
@@ -4542,22 +4542,22 @@ Tax_Tmp6
 Tax_Tmp7
 Tax_Tmp8
 Tax_Tmp9
-Admin_EfficDir - 4:3
-Admin_EfficInd - 4:3
-Admin_CostDir
-Admin_CostInd
+Admin_EfficDir - 4:3 +1:1 +1:3
+Admin_EfficInd - 4:3 +1:1 +1:3
+Admin_CostDir - +1:3
+Admin_CostInd - +1:3
 Admin_SupplyInd
 Admin_SupplyDir
 Admin_SupplyChangeDir
 Admin_SupplyChangeInd
 Admin_SupplyRestDir
 Admin_SupplyRestInd
-Admin_EfficChangeUni
-Admin_EfficChangeDir
-Admin_EfficChangeInd
-Admin_EfficRestUni
-Admin_EfficRestDir
-Admin_EfficRestInd
+Admin_EfficChangeUni - +1:1 +1:3
+Admin_EfficChangeDir - +1:1 +1:3
+Admin_EfficChangeInd - +1:1 +1:3
+Admin_EfficRestUni - +1:1 +1:3
+Admin_EfficRestDir - +1:1 +1:3
+Admin_EfficRestInd - +1:1 +1:3
 Admin_BaseUni
 Admin_BaseDir
 Admin_BaseInd
@@ -4594,14 +4594,14 @@ TaxD_REAlcoholBU
 TaxD_NOAlcoholBU
 TaxD_BGAlcoholBU
 TaxD_CLAlcoholBU
-TaxD_Fees 4:3
+TaxD_Fees 4:3 +1:3
 TaxD_Poll 4:3 +1:3
 TaxD_Land 4:3 +1:3
 TaxD_SaltBU 4:3 +1:3
 TaxD_SubstancesBU 4:3 +1:3
 TaxD_TimberBU 4:3 +1:3
 TaxD_AlcoholBU 4:3 +1:3
-TaxD_ExciseBU 4:3
+TaxD_ExciseBU 4:3 +1:3
 TaxD_PropertyBU 4:3 +1:3
 TaxD_Chattel 4:3 +1:3
 TaxD_Inheritance 4:3 +1:3
@@ -4616,7 +4616,7 @@ ProvTrade_BoughtProv1
 ProvTrade_BoughtProv2
 Tax_TimberBurden
 Tax_AlcoholBurden
-TaxD_Obligations - 4:3
+TaxD_Obligations - 4:3 +1:3
 Modi_AgricultureMax
 Modi_FisheryMax
 Modi_ForestryMax
@@ -5196,9 +5196,9 @@ Building_AcademicUL
 Building_R
 Building_UL
 Had_Heir
-Tax_EfficUni
-Tax_EfficInd
-Tax_EfficDir
+Tax_EfficUni - +1:1 +1:3
+Tax_EfficInd - +1:1 +1:3
+Tax_EfficDir - +1:1 +1:3
 Admin_Reach
 O_S_Index
 Had_PU
@@ -5255,15 +5255,15 @@ This_AllSubjects_DevProp
 NO_MPCrpt
 BG_MPCrpt
 CL_MPCrpt
-Tax_CostAdm - 4:3
-Tax_CostDip - 4:3
+Tax_CostAdm - 4:3 +1:3
+Tax_CostDip - 4:3 +1:3
 Tax_CostMil - 4:3
-Tax_CostLevyDraft 2:3 3:3 4:3
-Tax_CostLevyVolunt 2:3 3:3 4:3
-Tax_CostLevyFeudal 2:3 3:3 4:3
-Tax_CostLevyNoble 2:3 3:3 4:3
-Tax_CostLevyUrban 2:3 3:3 4:3
-Tax_CostLevyHorde 2:3 3:3 4:3
+Tax_CostLevyDraft 2:3 3:3 4:3 +1:3
+Tax_CostLevyVolunt 2:3 3:3 4:3 +1:3
+Tax_CostLevyFeudal 2:3 3:3 4:3 +1:3
+Tax_CostLevyNoble 2:3 3:3 4:3 +1:3
+Tax_CostLevyUrban 2:3 3:3 4:3 +1:3
+Tax_CostLevyHorde 2:3 3:3 4:3 +1:3
 Tax_CostTaxLand - 4:3
 Tax_CostTaxProp - 4:3
 Tax_CostTaxFeudal - 4:3
@@ -5661,9 +5661,9 @@ Infra_PathingNomad
 Modi_BuildingCost - 4:3
 Modi_BuildingTime - 4:3
 Tax_AdminEffic
-TaxD_Farming 4:3
-TaxD_Indirect 4:3
-TaxD_Direct 4:3
+TaxD_Farming 4:3 +1:3
+TaxD_Indirect 4:3 +1:3
+TaxD_Direct 4:3 +1:3
 NO_IncomeFarm - 4:3
 BG_IncomeFarm - 4:3
 CL_IncomeFarm - 4:3
@@ -7218,18 +7218,18 @@ Mil_22
 Mil_23
 Mil_24
 Mil_41
-Mil_Navy5 - 3:3
-Mil_Navy22 - 3:3
-Mil_Navy23 - 3:3
-Mil_Navy24 - 3:3
+Mil_Navy5 - 3:3 +1:3
+Mil_Navy22 - 3:3 +1:3
+Mil_Navy23 - 3:3 +1:3
+Mil_Navy24 - 3:3 +1:3
 Mil_Maint
-Mil_Maint1 3:3
-Mil_Maint2 3:3
-Mil_Maint5 3:3
-Mil_Maint21 3:3
-Mil_Maint22 3:3
-Mil_Maint24 3:3
-Mil_Maint41 3:3
+Mil_Maint1 3:3 +1:3
+Mil_Maint2 3:3 +1:3
+Mil_Maint5 3:3 +1:3
+Mil_Maint21 3:3 +1:3
+Mil_Maint22 3:3 +1:3
+Mil_Maint24 3:3 +1:3
+Mil_Maint41 3:3 +1:3
 Mil_Build
 Mil_Build1 3:3 +1:3
 Mil_Build2 3:3 +1:3
@@ -7249,7 +7249,7 @@ BU_MPBuild - 4:3
 Mil_CostMaint
 Mil_CostBuild
 NO_MPNO
-NO_MPNOCur 2:3 3:3
+NO_MPNOCur 2:3 3:3 +1:3
 NO_MPNOSkill
 NO_MPNOMaintSize
 NO_MPNOMaintSkill
@@ -7257,7 +7257,7 @@ NO_MPNOBuildSize 2:3 +1:3
 NO_MPNODisband
 NO_MPNOSkillGain
 NO_MPSF
-NO_MPSFCur 2:3 3:3
+NO_MPSFCur 2:3 3:3 +1:3
 NO_MPSFSkill
 NO_MPSFMaintSize
 NO_MPSFMaintSkill
@@ -7265,7 +7265,7 @@ NO_MPSFBuildSize 2:3 +1:3
 NO_MPSFDisband
 NO_MPSFSkillGain
 BG_MPBG
-BG_MPBGCur 2:3 3:3
+BG_MPBGCur 2:3 3:3 +1:3
 BG_MPBGSkill
 BG_MPBGMaintSize
 BG_MPBGMaintSkill
@@ -7273,7 +7273,7 @@ BG_MPBGBuildSize 2:3 +1:3
 BG_MPBGDisband
 BG_MPBGSkillGain
 BG_MPRE
-BG_MPRECur 2:3 3:3
+BG_MPRECur 2:3 3:3 +1:3
 BG_MPRESkill
 BG_MPREMaintSize
 BG_MPREMaintSkill
@@ -7281,7 +7281,7 @@ BG_MPREBuildSize 2:3 +1:3
 BG_MPREDisband
 BG_MPRESkillGain
 TR_MPNO
-TR_MPNOCur 2:3 3:3
+TR_MPNOCur 2:3 3:3 +1:3
 TR_MPNOSkill
 TR_MPNOMaintSize
 TR_MPNOMaintSkill
@@ -7305,7 +7305,7 @@ TR_MPCLBuildSize 2:3 +1:3
 TR_MPCLDisband
 TR_MPCLSkillGain
 TR_MPSF
-TR_MPSFCur 2:3 3:3
+TR_MPSFCur 2:3 3:3 +1:3
 TR_MPSFSkill
 TR_MPSFMaintSize
 TR_MPSFMaintSkill
@@ -7372,17 +7372,17 @@ Stat_MPNO
 Stat_MPBG
 Stat_MPTR
 NO_SpendMP 2:3 4:3 +1:3
-NO_SpendMPMaint 2:3 3:3
-NO_SpendMPBuild 2:3 3:3
-BG_SpendMP 2:3 3:3 4:3
-BG_SpendMPMaint 2:3 3:3
-BG_SpendMPBuild 2:3 3:3
-TR_SpendMP 2:3 3:3
-TR_SpendMPMaint 2:3 3:3
-TR_SpendMPBuild 2:3 3:3
+NO_SpendMPMaint 2:3 3:3 +1:3
+NO_SpendMPBuild 2:3 3:3 +1:3
+BG_SpendMP 2:3 3:3 4:3 +1:3
+BG_SpendMPMaint 2:3 3:3 +1:3
+BG_SpendMPBuild 2:3 3:3 +1:3
+TR_SpendMP 2:3 3:3 +1:3
+TR_SpendMPMaint 2:3 3:3 +1:3
+TR_SpendMPBuild 2:3 3:3 +1:3
 BU_SpendMP 2:3 3:3 +1:3
-BU_SpendMPMaint 2:3 3:3
-BU_SpendMPBuild 2:3 3:3 4:3
+BU_SpendMPMaint 2:3 3:3 +1:3
+BU_SpendMPBuild 2:3 3:3 4:3 +1:3
 Mil_Fill - 4:3
 Mil_MaintSpend
 Mil_BuildSpend
@@ -7817,10 +7817,10 @@ Anatolian_PowerAE
 Anatolian_PowerTmp
 Modi_CorruptionElites
 Class_IncomeDole 4:3
-BU_PropertyMisc - 4:3
-WK_SF
+BU_PropertyMisc - 4:3 +1:3
+WK_SF - +1:3
 WK_NM
-WK_RE
+WK_RE - +1:3
 WK_NO
 WK_BG
 WK_CL
@@ -7832,7 +7832,7 @@ WK_NOTDmnd
 WK_BGTDmnd
 WK_CLTDmnd
 WK_LTTDmnd
-WK_SFNet
+WK_SFNet - +1:3
 WK_RENet
 WK_NONet
 WK_BGNet
@@ -8007,12 +8007,12 @@ Tax_CostMilService
 Tax_Emperor
 Modi_Labor
 TaxD_BUPropertyNeg - 4:3
-Crpt_NO
-Crpt_BG
-Crpt_CL
-Crpt_State
-Crpt_LA
-Crpt_Wages
+Crpt_NO - +1:1 +1:3
+Crpt_BG - +1:1 +1:3
+Crpt_CL - +1:1 +1:3
+Crpt_State - +1:1 +1:3
+Crpt_LA - +1:2 +1:3
+Crpt_Wages - +1:2 +1:3
 Crpt_Other
 DiploAnnexMod
 Tax_Knights
@@ -8877,7 +8877,7 @@ BG_Bought10
 CL_Bought10
 TaxD_RERents - 4:3 +1:3
 TaxD_BGRents - 4:3 +1:3
-TaxD_Rents - 4:3
+TaxD_Rents - 4:3 +1:3
 SF_Dmnd10
 NM_Dmnd10
 RE_Dmnd10
@@ -8904,7 +8904,7 @@ Building_IndustrialWealthR - +1:1 +1:0
 CH_sibling_S3_Marriage_Tag
 Building_AcademicWealthR - +1:1 +1:0
 CH_sibling_S0_Marriage_Slot
-UNUSED_CH_sibling_S1_Marriage_Slot
+ProvView_Pop1 - +1:3
 CH_sibling_S2_Marriage_Slot
 CH_sibling_S3_Marriage_Slot
 CH_sibling_S4_Marriage_Slot
@@ -9142,7 +9142,7 @@ Diplo_Tmp6
 Diplo_Tmp7
 Diplo_Tmp8
 Diplo_Tmp9
-MP_RealTotal
+MP_RealTotal - +1:3
 Diplo_Mil_Strength
 Diplo_Navy_Strength
 Diplo_WellBeeing
@@ -9171,7 +9171,7 @@ Ghazi_Tmp0
 Ghazi_Tmp1
 Ghazi_Tmp2
 Modi_CorruptionReform
-Crpt_Reform
+Crpt_Reform - +1:1 +1:3
 Privilege_BUOffice
 Privilege_BUFarm
 Privilege_BUTenure
@@ -9381,8 +9381,8 @@ TaxD_NOTributeTR
 TaxD_BGTributeTR
 TaxD_CLTributeTR
 TaxD_TributeTR
-TaxD_BGCommerce - 4:3
-TaxD_Commerce 4:3
+TaxD_BGCommerce - 4:3 +1:3
+TaxD_Commerce 4:3 +1:3
 TaxD_SFSurplusNO
 TaxD_SFSurplusBG
 TaxD_SFSurplusCL
@@ -9456,10 +9456,10 @@ TaxD_RentsHigh
 TaxD_ObligationsTRHigh
 TaxD_ObligationsTRMed
 TaxD_ObligationsTRLow
-TaxD_NOObligationsNO
+TaxD_NOObligationsNO - +1:3
 TaxD_NOObligationsBG
-TaxD_BGObligationsBG
-TaxD_CLObligationsCL
+TaxD_BGObligationsBG - +1:3
+TaxD_CLObligationsCL - +1:3
 TaxD_SFExciseBG
 TaxD_REExciseBG
 TaxD_BGExciseBG
@@ -9680,7 +9680,7 @@ TaxD_CharitySF
 TaxD_CLCharitySF
 TaxD_CharityRE
 TaxD_CLCharityRE
-TaxD_Donations
+TaxD_Donations - +1:3
 SF_IncomeTax
 RE_IncomeTax
 NM_IncomeTax
@@ -10121,19 +10121,19 @@ Total_Internal_Import_Share 3:1
 UNUSED_Total_External_Export_Share 3:1
 UNUSED_Total_External_Import_Share 3:1
 Modi_FarmOutput
-Balance_Good1 4:3 6:3
-Balance_Good2 4:3 6:3
-Balance_Good4 4:3 6:3
-Balance_Good5 4:3 6:3
-Balance_Good6 4:3 6:3
-Balance_Good9 4:3 6:3
-Balance_Good10 4:3 6:3
-Balance_Good21 4:3 6:3
-Balance_Good22 4:3 6:3
-Balance_Good23 4:3 6:3
-Balance_Good24 4:3 6:3
-Balance_Good25 4:3 6:3
-Balance_Good41 4:3 6:3
+Balance_Good1 4:3 6:3 +1:3
+Balance_Good2 4:3 6:3 +1:3
+Balance_Good4 4:3 6:3 +1:3
+Balance_Good5 4:3 6:3 +1:3
+Balance_Good6 4:3 6:3 +1:3
+Balance_Good9 4:3 6:3 +1:3
+Balance_Good10 4:3 6:3 +1:3
+Balance_Good21 4:3 6:3 +1:3
+Balance_Good22 4:3 6:3 +1:3
+Balance_Good23 4:3 6:3 +1:3
+Balance_Good24 4:3 6:3 +1:3
+Balance_Good25 4:3 6:3 +1:3
+Balance_Good41 4:3 6:3 +1:3
 Modi_GameOutput
 Land_Rugged
 MP_Losses
@@ -10274,27 +10274,27 @@ CH_child_S0_Claim_S0
 CH_child_S1_Claim_S0
 CH_child_S2_Claim_S0
 CH_child_S3_Claim_S0
-UNUSED_CH_child_S4_Claim_S0
+ProvView_Pop2 - +1:3
 CH_child_S0_Claim_S1
-UNUSED_CH_child_S1_Claim_S1
+ProvView_Pop3 - +1:3
 CH_child_S2_Claim_S1
 CH_child_S3_Claim_S1
-UNUSED_CH_child_S4_Claim_S1
-UNUSED_CH_child_S0_Claim_S2
-UNUSED_CH_child_S1_Claim_S2
-UNUSED_CH_child_S2_Claim_S2
+ProvView_Pop4 - +1:3
+ProvView_Pop5 - +1:3
+ProvView_Pop6 - +1:3
+ProvView_Pop7 - +1:3
 CH_child_S3_Claim_S2
-UNUSED_CH_child_S4_Claim_S2
-UNUSED_CH_child_S0_Claim_S3
-UNUSED_CH_child_S1_Claim_S3
-UNUSED_CH_child_S2_Claim_S3
-UNUSED_CH_child_S3_Claim_S3
-UNUSED_CH_child_S4_Claim_S3
-UNUSED_CH_child_S0_Claim_S4
-UNUSED_CH_child_S1_Claim_S4
-UNUSED_CH_child_S2_Claim_S4
-UNUSED_CH_child_S3_Claim_S4
-UNUSED_CH_child_S4_Claim_S4
+ProvView_Pop8 - +1:3
+ProvView_Pop9 - +1:3
+ProvView_Pop10 - +1:3
+ProvView_PopLow
+ProvView_PopSpan
+ProvView_Army1 - +1:3
+ProvView_Army2 - +1:3
+ProvView_Army3 - +1:3
+ProvView_Army4 - +1:3
+ProvView_Army5 - +1:3
+ProvView_Army6 - +1:3
 Atlas_BGUnitsBuilding
 Atlas_CLUnitsAgriculture
 Atlas_CLUnitsForestry
@@ -10323,28 +10323,28 @@ Atlas_REUnitsIndustrial
 Atlas_REUnitsAcademic
 Atlas_REUnitsResources
 Atlas_REUnitsBuilding
-UNUSED_CH_relative_S3_Claim_S0
-UNUSED_CH_relative_S4_Claim_S0
-UNUSED_CH_relative_S0_Claim_S1
-UNUSED_CH_relative_S1_Claim_S1
-UNUSED_CH_relative_S2_Claim_S1
-UNUSED_CH_relative_S3_Claim_S1
-UNUSED_CH_relative_S4_Claim_S1
-UNUSED_CH_relative_S0_Claim_S2
+ProvView_Army7 - +1:3
+ProvView_Army8 - +1:3
+ProvView_Army9 - +1:3
+ProvView_Army10 - +1:3
+ProvView_ArmyLow
+ProvView_ArmySpan
+TaxD_TotalLast - +1:3
+TaxD_ClassSum - +1:3
 CH_relative_S1_Claim_S2
-UNUSED_CH_relative_S2_Claim_S2
-UNUSED_CH_relative_S3_Claim_S2
-UNUSED_CH_relative_S4_Claim_S2
+Crpt_Rest - +1:1
+BU_MilPaid
+NO_MilPaid
 CH_relative_S0_Claim_S3
-UNUSED_CH_relative_S1_Claim_S3
-UNUSED_CH_relative_S2_Claim_S3
-UNUSED_CH_relative_S3_Claim_S3
+BG_MilPaid
+ProvView_TownHands - +1:3
+TR_MilPaid
 CH_relative_S4_Claim_S3
-UNUSED_CH_relative_S0_Claim_S4
+ProvView_NOLoyChange - +1:2
 CH_relative_S1_Claim_S4
 CH_relative_S2_Claim_S4
-UNUSED_CH_relative_S3_Claim_S4
-UNUSED_CH_relative_S4_Claim_S4
+ProvView_BGLoyChange - +1:2
+ProvView_CLLoyChange - +1:2
 CH_Tmp_0
 CH_Tmp_1
 CH_Tmp_2
@@ -10570,50 +10570,50 @@ TradeDisplay_SectorSubsistEarn23 4:3 6:3
 TradeDisplay_SectorSubsistEarn24 4:3 6:3
 TradeDisplay_SectorSubsistEarn25 4:3 6:3
 TradeDisplay_SectorSubsistEarn41 4:3 6:3
-TradeDisplay_SectorEarn1 4:3 6:3
-TradeDisplay_SectorEarn2 4:3 6:3
-TradeDisplay_SectorEarn4 4:3 6:3
-TradeDisplay_SectorEarn5 4:3 6:3
-TradeDisplay_SectorEarn6 4:3 6:3
-TradeDisplay_SectorEarn9 4:3 6:3
-TradeDisplay_SectorEarn10 4:3 6:3
-TradeDisplay_SectorEarn21 4:3 6:3
-TradeDisplay_SectorEarn22 4:3 6:3
-TradeDisplay_SectorEarn23 4:3 6:3
-TradeDisplay_SectorEarn24 4:3 6:3
-TradeDisplay_SectorEarn25 4:3 6:3
-TradeDisplay_SectorEarn41 4:3 6:3
-TradeDisplay_SectorSpend1 4:3 6:3
-TradeDisplay_SectorSpend2 4:3 6:3
-TradeDisplay_SectorSpend4 4:3 6:3
-TradeDisplay_SectorSpend5 4:3 6:3
-TradeDisplay_SectorSpend6 4:3 6:3
-TradeDisplay_SectorSpend9 4:3 6:3
-TradeDisplay_SectorSpend10 4:3 6:3
-TradeDisplay_SectorSpend21 4:3 6:3
-TradeDisplay_SectorSpend22 4:3 6:3
-TradeDisplay_SectorSpend23 4:3 6:3
-TradeDisplay_SectorSpend24 4:3 6:3
-TradeDisplay_SectorSpend25 4:3 6:3
-TradeDisplay_SectorSpend41 4:3 6:3
+TradeDisplay_SectorEarn1 4:3 6:3 +1:3
+TradeDisplay_SectorEarn2 4:3 6:3 +1:3
+TradeDisplay_SectorEarn4 4:3 6:3 +1:3
+TradeDisplay_SectorEarn5 4:3 6:3 +1:3
+TradeDisplay_SectorEarn6 4:3 6:3 +1:3
+TradeDisplay_SectorEarn9 4:3 6:3 +1:3
+TradeDisplay_SectorEarn10 4:3 6:3 +1:3
+TradeDisplay_SectorEarn21 4:3 6:3 +1:3
+TradeDisplay_SectorEarn22 4:3 6:3 +1:3
+TradeDisplay_SectorEarn23 4:3 6:3 +1:3
+TradeDisplay_SectorEarn24 4:3 6:3 +1:3
+TradeDisplay_SectorEarn25 4:3 6:3 +1:3
+TradeDisplay_SectorEarn41 4:3 6:3 +1:3
+TradeDisplay_SectorSpend1 4:3 6:3 +1:3
+TradeDisplay_SectorSpend2 4:3 6:3 +1:3
+TradeDisplay_SectorSpend4 4:3 6:3 +1:3
+TradeDisplay_SectorSpend5 4:3 6:3 +1:3
+TradeDisplay_SectorSpend6 4:3 6:3 +1:3
+TradeDisplay_SectorSpend9 4:3 6:3 +1:3
+TradeDisplay_SectorSpend10 4:3 6:3 +1:3
+TradeDisplay_SectorSpend21 4:3 6:3 +1:3
+TradeDisplay_SectorSpend22 4:3 6:3 +1:3
+TradeDisplay_SectorSpend23 4:3 6:3 +1:3
+TradeDisplay_SectorSpend24 4:3 6:3 +1:3
+TradeDisplay_SectorSpend25 4:3 6:3 +1:3
+TradeDisplay_SectorSpend41 4:3 6:3 +1:3
 DEFINE_AI_BUILDS_AMENITIES_POP_RATIO_BELOW_CAP
 temp_bought
 temp_sold
 Prev_Total_External_Export
 Prev_Total_External_Import
-Display_TN_SectorStockpile1 - 4:3
-Display_TN_SectorStockpile2 - 4:3
-Display_TN_SectorStockpile4 - 4:3
-Display_TN_SectorStockpile5 - 4:3
-Display_TN_SectorStockpile6 - 4:3
-Display_TN_SectorStockpile9 - 4:3
-Display_TN_SectorStockpile10 - 4:3
-Display_TN_SectorStockpile21 - 4:3
-Display_TN_SectorStockpile22 - 4:3
-Display_TN_SectorStockpile23 - 4:3
-Display_TN_SectorStockpile24 - 4:3
-Display_TN_SectorStockpile25 - 4:3
-Display_TN_SectorStockpile41 - 4:3
+Display_TN_SectorStockpile1 - 4:3 +1:3
+Display_TN_SectorStockpile2 - 4:3 +1:3
+Display_TN_SectorStockpile4 - 4:3 +1:3
+Display_TN_SectorStockpile5 - 4:3 +1:3
+Display_TN_SectorStockpile6 - 4:3 +1:3
+Display_TN_SectorStockpile9 - 4:3 +1:3
+Display_TN_SectorStockpile10 - 4:3 +1:3
+Display_TN_SectorStockpile21 - 4:3 +1:3
+Display_TN_SectorStockpile22 - 4:3 +1:3
+Display_TN_SectorStockpile23 - 4:3 +1:3
+Display_TN_SectorStockpile24 - 4:3 +1:3
+Display_TN_SectorStockpile25 - 4:3 +1:3
+Display_TN_SectorStockpile41 - 4:3 +1:3
 lol_synodvote_infavour
 lol_synodvote_against
 hus_synodvote_infavour
@@ -10893,24 +10893,24 @@ CW_Tmp2
 CW_Tmp3
 CW_Tmp4
 CW_Tmp5
-NO_MilBudget
-BG_MilBudget
-TR_MilBudget
-BU_MilBudget - 4:3
+NO_MilBudget - +1:3
+BG_MilBudget - +1:3
+TR_MilBudget - +1:3
+BU_MilBudget - 4:3 +1:3
 NO_MilBudgetScalar
 BG_MilBudgetScalar
 TR_MilBudgetScalar
 BU_MilBudgetScalar - 4:3
 Mil_BUSliderSave - 4:3
-NO_BudgetedMP 2:3 3:3
-BG_BudgetedMP 2:3 3:3
-TR_BudgetedMP 2:3 3:3
-BU_BudgetedMP 2:3 3:3 4:3
+NO_BudgetedMP 2:3 3:3 +1:3
+BG_BudgetedMP 2:3 3:3 +1:3
+TR_BudgetedMP 2:3 3:3 +1:3
+BU_BudgetedMP 2:3 3:3 4:3 +1:3
 BU_SpendMPMaintSave
-NO_BudgetedMPCost
-BG_BudgetedMPCost
-TR_BudgetedMPCost
-BU_BudgetedMPCost - 4:3
+NO_BudgetedMPCost - +1:3
+BG_BudgetedMPCost - +1:3
+TR_BudgetedMPCost - +1:3
+BU_BudgetedMPCost - 4:3 +1:3
 Mil_MPMaint
 Mil_MPBuild
 SF_Dmnd24
@@ -10957,17 +10957,17 @@ Modi_REDemand6
 Modi_NODemand6
 Modi_BGDemand6
 Modi_CLDemand6
-TaxD_SF_BU 4:3
+TaxD_SF_BU 4:3 +1:3
 TaxD_SF_Flow
-TaxD_RE_BU 4:3
+TaxD_RE_BU 4:3 +1:3
 TaxD_RE_Flow
 TaxD_NM_BU 4:3
 TaxD_NM_Flow
-TaxD_NO_BU 4:3
+TaxD_NO_BU 4:3 +1:3
 TaxD_NO_Flow - 4:3
-TaxD_BG_BU 4:3
+TaxD_BG_BU 4:3 +1:3
 TaxD_BG_Flow - 4:3
-TaxD_CL_BU 4:3
+TaxD_CL_BU 4:3 +1:3
 TaxD_CL_Flow - 4:3
 SF_IncomeSpend
 RE_IncomeSpend
@@ -10976,16 +10976,16 @@ NO_IncomeSpend - 4:3
 BG_IncomeSpend - 4:3
 CL_IncomeSpend - 4:3
 TaxD_NM
-NO_MPCur 2:3 3:3
+NO_MPCur 2:3 3:3 +1:3
 NO_MPBuildSize 2:3 +1:3
 NO_MPDisband 2:3 +1:3
-BG_MPCur 2:3 3:3
+BG_MPCur 2:3 3:3 +1:3
 BG_MPBuildSize 2:3 +1:3
 BG_MPDisband 2:3 +1:3
-TR_MPCur 2:3 3:3
+TR_MPCur 2:3 3:3 +1:3
 TR_MPBuildSize 2:3 +1:3
 TR_MPDisband 2:3 +1:3
-BU_MPCur 2:3 3:3
+BU_MPCur 2:3 3:3 +1:3
 BU_MPBuildSize 2:3 +1:3
 BU_MPDisband 2:3 +1:3
 Modi_Militarism
@@ -11782,9 +11782,9 @@ Sector_TagID
 HRE_GER_Integration
 HRE_ITA_Integration
 UNUSED_HRE_ARL_Integration
-Class_RLaborTotal
+Class_RLaborTotal - +1:3
 Class_NMLaborTotal
-Class_ULLaborTotal
+Class_ULLaborTotal - +1:3
 Class_NOLaborTotal
 Class_BGLaborTotal
 Class_CLLaborTotal
@@ -12002,10 +12002,10 @@ MN_89_N
 MN_89_P
 MN_90_N
 MN_90_P
-Class_RuralChange 4:3
-Class_UrbanChange 4:3
-Class_NotablesChange 4:3
-Class_TotalChange 4:3
+Class_RuralChange 4:3 +1:3
+Class_UrbanChange 4:3 +1:3
+Class_NotablesChange 4:3 +1:3
+Class_TotalChange 4:3 +1:3
 Class_RuralPromoted
 Class_UrbanPromoted
 Class_NotablesPromoted
@@ -12014,13 +12014,13 @@ Class_RuralDemoted
 Class_UrbanDemoted
 Class_NotablesDemoted
 Class_TotalDemoted
-Class_RuralFillLifeC 4:3
-Class_UrbanFillLifeC 4:3
-Class_NotablesFillLifeC 4:3
+Class_RuralFillLifeC 4:3 +1:0
+Class_UrbanFillLifeC 4:3 +1:0
+Class_NotablesFillLifeC 4:3 +1:0
 Class_TotalFillLifeC 4:3
-Class_RuralWealthPC 4:3
-Class_UrbanWealthPC 4:3
-Class_NotablesWealthPC 4:3
+Class_RuralWealthPC 4:3 +1:3
+Class_UrbanWealthPC 4:3 +1:3
+Class_NotablesWealthPC 4:3 +1:3
 Class_TotalWealthPC 4:3
 Class_BudgetedMP 4:3 +1:3
 Building_Industrial10
@@ -12030,7 +12030,7 @@ Building_Extraction10
 Building_Forestry10
 Building_Agriculture10
 Building_Academic10
-Mil_Navy10
+Mil_Navy10 - +1:3
 Infra_S010
 Infra_S110
 Infra_S210
@@ -12158,7 +12158,7 @@ StatePropertyCommercial
 Modi_StatePropertyCommercial
 StatePropertyAcademic
 Modi_StatePropertyAcademic
-Crpt_StateP
+Crpt_StateP - +1:1 +1:3
 BuyOutValue
 BuyOutAmount
 BuyOutTarget
