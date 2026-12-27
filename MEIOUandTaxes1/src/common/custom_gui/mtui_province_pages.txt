@@ -4988,19 +4988,19 @@ custom_button = {
 	}
 }
 custom_text_box = {
-	name = mtui_page_report_ProdU_ProfitPerc_3_2
+	name = mtui_page_report_ProdU_Spend_2_2
 	potential = { }
 }
 custom_button = {
-	name = mtui_page_report_ProdU_ProfitPerc_3_2
+	name = mtui_page_report_ProdU_Spend_2_2
 	potential = { always = no }
 }
 custom_text_box = {
-	name = mtui_page_report_ProdU_ProfitPerc_4
+	name = mtui_page_report_ProdU_Spend_3
 	potential = { }
 }
 custom_button = {
-	name = mtui_page_report_ProdU_ProfitPerc_4
+	name = mtui_page_report_ProdU_Spend_3
 	potential = { always = no }
 }
 custom_text_box = {

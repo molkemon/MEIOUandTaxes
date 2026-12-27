@@ -344,7 +344,7 @@ guiTypes = {
 					scripted = yes
 				}
 				instantTextBoxType = {
-					name = "mtui_page_report_ProdU_ProfitPerc_3_2"
+					name = "mtui_page_report_ProdU_Spend_2_2"
 					scripted = yes
 					position = { x = 15 y = 132 }
 					font = "vic_18"
@@ -357,7 +357,7 @@ guiTypes = {
 					alwaystransparent = yes
 				}
 				instantTextBoxType = {
-					name = "mtui_page_report_ProdU_ProfitPerc_4"
+					name = "mtui_page_report_ProdU_Spend_3"
 					scripted = yes
 					position = { x = 272 y = 132 }
 					font = "vic_18"

@@ -5914,14 +5914,14 @@ defined_text = {
 	}
 }
 defined_text = {
-	name = mtui_page_report_ProdU_ProfitPerc
+	name = mtui_page_report_ProdU_Spend
 	random = no
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_a
-		trigger = { is_key_equal = { lhs = ProdU_ProfitPerc value = 0 } }
+		localisation_key = mtui_page_report_ProdU_Spend_a
+		trigger = { is_key_equal = { lhs = ProdU_Spend value = 0 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_b
+		localisation_key = mtui_page_report_ProdU_Spend_b
 	}
 }
 defined_text = {
@@ -5940,22 +5940,22 @@ defined_text = {
 	}
 }
 defined_text = {
-	name = mtui_page_report_ProdU_ProfitPerc_2
+	name = mtui_page_report_ProdU_ProfitPerc
 	random = no
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_2_a
+		localisation_key = mtui_page_report_ProdU_ProfitPerc_a
 		trigger = { is_key_equal = { lhs = ProdU_ProfitPerc value = 0 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_2_b
+		localisation_key = mtui_page_report_ProdU_ProfitPerc_b
 		trigger = { check_key = { lhs = ProdU_ProfitPerc value = 15 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_2_c
+		localisation_key = mtui_page_report_ProdU_ProfitPerc_c
 		trigger = { check_key = { lhs = ProdU_ProfitPerc value = 0 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_2_d
+		localisation_key = mtui_page_report_ProdU_ProfitPerc_d
 	}
 }
 defined_text = {
@@ -6030,41 +6030,41 @@ defined_text = {
 	}
 }
 defined_text = {
-	name = mtui_page_report_ProdU_ProfitPerc_3
+	name = mtui_page_report_ProdU_Spend_2
 	random = no
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_a
-		trigger = { is_key_equal = { lhs = ProdU_ProfitPerc value = 0 } }
+		localisation_key = mtui_page_report_ProdU_Spend_2_a
+		trigger = { is_key_equal = { lhs = ProdU_Spend value = 0 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_b
+		localisation_key = mtui_page_report_ProdU_Spend_2_b
 		trigger = {
 			check_key = { lhs = ProdU_ProfitPerc value = 15 }
 			NOT = { check_key = { lhs = Prod_FillUL value = 85 } }
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_c
+		localisation_key = mtui_page_report_ProdU_Spend_2_c
 		trigger = { check_key = { lhs = ProdU_ProfitPerc value = 30 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_d
+		localisation_key = mtui_page_report_ProdU_Spend_2_d
 		trigger = { check_key = { lhs = ProdU_ProfitPerc value = 15 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_e
+		localisation_key = mtui_page_report_ProdU_Spend_2_e
 		trigger = { check_key = { lhs = ProdU_ProfitPerc value = 5 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_f
+		localisation_key = mtui_page_report_ProdU_Spend_2_f
 		trigger = { check_key = { lhs = ProdU_ProfitPerc value = 0 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_g
+		localisation_key = mtui_page_report_ProdU_Spend_2_g
 		trigger = { check_key = { lhs = ProdU_ProfitPerc value = -15 } }
 	}
 	text = {
-		localisation_key = mtui_page_report_ProdU_ProfitPerc_3_h
+		localisation_key = mtui_page_report_ProdU_Spend_2_h
 	}
 }
 defined_text = {
