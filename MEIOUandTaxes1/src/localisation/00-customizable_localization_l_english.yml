@@ -67,3 +67,4 @@
  string_unknown_dynasty:1 "A §Y$COUNTRY_ADJ$§W noble succeeds to the throne"
  string_succession_war:1 "Succession War between §Y$COUNTRY1$§W and §Y$COUNTRY2$§W"
  string_inherited:1 "§Y$COUNTRY1$§W gets inherited by §Y$COUNTRY2$§W"
+ string_nobility_name: "nobles"
