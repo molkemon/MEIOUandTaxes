@@ -5236,80 +5236,111 @@ defined_text = {
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_c
-		trigger = { owner = { culture_group = low_frankish } }
+		trigger = { owner = { primary_culture = frisian } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_d
+		trigger = { owner = { OR = { primary_culture = wallonian primary_culture = frankish } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_e
+		trigger = { owner = { culture_group = low_frankish } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_f
 		trigger = {
 			owner = { OR = { culture_group = scandinavian culture_group = finnic culture_group = finno_ugric } }
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_e
+		localisation_key = mtui_page_report_owner_or_primary_culture_g
 		trigger = { owner = { culture_group = gaelic } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_f
-		trigger = {
-			owner = { OR = { culture_group = british culture_group = brythonic culture_group = colonial_british } }
-		}
-	}
-	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_g
-		trigger = { owner = { OR = { culture_group = langue_d_oil culture_group = colonial_french } } }
-	}
-	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_h
-		trigger = { owner = { culture_group = langue_d_oc } }
+		trigger = { owner = { culture_group = colonial_british } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_i
-		trigger = { owner = { OR = { primary_culture = portuguese primary_culture = portuguese_colonial } } }
+		trigger = { owner = { OR = { culture_group = british culture_group = brythonic } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_j
-		trigger = {
-			owner = { OR = { culture_group = iberian culture_group = basque_group culture_group = colonial_spanish } }
-		}
+		trigger = { owner = { OR = { culture_group = langue_d_oil culture_group = colonial_french } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_k
-		trigger = { owner = { culture_group = napolitan } }
+		trigger = { owner = { OR = { primary_culture = arpitan primary_culture = vivaroaupenc } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_l
-		trigger = { owner = { OR = { culture_group = latin culture_group = colonial_latin } } }
+		trigger = { owner = { culture_group = langue_d_oc } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_m
-		trigger = { owner = { culture_group = magyar } }
+		trigger = { owner = { primary_culture = portuguese } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_n
-		trigger = { owner = { OR = { culture_group = west_slavic culture_group = baltic } } }
+		trigger = { owner = { OR = { primary_culture = portuguese_colonial primary_culture = brazilian } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_o
-		trigger = { owner = { culture_group = east_slavic } }
+		trigger = {
+			owner = {
+				OR = { culture_group = iberian culture_group = basque_group culture_group = colonial_spanish }
+				religion_group = christian
+			}
+		}
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_p
-		trigger = { owner = { OR = { culture_group = balkan_slavic culture_group = romanian } } }
+		trigger = { owner = { primary_culture = sardinian } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_q
-		trigger = { owner = { OR = { culture_group = greek_group culture_group = albanese } } }
+		trigger = { owner = { culture_group = napolitan } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_r
-		trigger = { owner = { culture_group = georgian_group } }
+		trigger = { owner = { OR = { culture_group = latin culture_group = colonial_latin } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_s
-		trigger = { owner = { culture_group = oghuz } }
+		trigger = { owner = { culture_group = magyar } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_t
+		trigger = {
+			owner = { OR = { primary_culture = czech primary_culture = moravian primary_culture = silesian } }
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_u
+		trigger = { owner = { OR = { culture_group = west_slavic culture_group = baltic } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_v
+		trigger = { owner = { culture_group = east_slavic } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_w
+		trigger = { owner = { OR = { culture_group = balkan_slavic culture_group = romanian } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_x
+		trigger = { owner = { OR = { culture_group = greek_group culture_group = albanese } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_y
+		trigger = { owner = { culture_group = georgian_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_z
+		trigger = { owner = { culture_group = oghuz } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_aa
 		trigger = {
 			owner = {
 				OR = {
@@ -5322,11 +5353,31 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_u
+		localisation_key = mtui_page_report_owner_or_primary_culture_bb
+		trigger = { owner = { primary_culture = ryukyuan } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_cc
 		trigger = { owner = { OR = { culture_group = japanese_g culture_group = colonial_japanese } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_v
+		localisation_key = mtui_page_report_owner_or_primary_culture_dd
+		trigger = {
+			owner = {
+				OR = { primary_culture = jurcen primary_culture = zuchen primary_culture = hulun primary_culture = woji }
+			}
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_ee
+		trigger = {
+			owner = {
+				OR = { culture_group = zuqun culture_group = loloish culture_group = rau_group culture_group = bizika_group }
+			}
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_ff
 		trigger = {
 			owner = {
 				OR = {
@@ -5340,29 +5391,31 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_w
+		localisation_key = mtui_page_report_owner_or_primary_culture_gg
 		trigger = { owner = { culture_group = vietic } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_x
+		localisation_key = mtui_page_report_owner_or_primary_culture_hh
 		trigger = { owner = { culture_group = tibetic } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_y
+		localisation_key = mtui_page_report_owner_or_primary_culture_ii
+		trigger = { owner = { primary_culture = ahom } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_jj
 		trigger = {
 			owner = {
 				OR = {
 					culture_group = hindi
 					culture_group = rajput
-					culture_group = marathi_group
 					culture_group = eastern_aryan
 					culture_group = central_indian
 					culture_group = pahari_group
-					culture_group = dravidian
-					culture_group = elu
 					culture_group = indus_group
 					culture_group = dardic
-					culture_group = assamese_group
+					culture_group = dravidian
+					culture_group = marathi_group
 					culture_group = munda_group
 				}
 				religion_group = muslim
@@ -5370,72 +5423,162 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_z
+		localisation_key = mtui_page_report_owner_or_primary_culture_kk
 		trigger = {
 			owner = {
 				OR = {
 					culture_group = hindi
 					culture_group = rajput
-					culture_group = marathi_group
 					culture_group = eastern_aryan
 					culture_group = central_indian
 					culture_group = pahari_group
-					culture_group = dravidian
-					culture_group = elu
 					culture_group = indus_group
 					culture_group = dardic
-					culture_group = assamese_group
-					culture_group = munda_group
 				}
 			}
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_aa
+		localisation_key = mtui_page_report_owner_or_primary_culture_ll
+		trigger = { owner = { culture_group = marathi_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_mm
+		trigger = { owner = { OR = { primary_culture = kannada primary_culture = tuluva } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_nn
+		trigger = { owner = { OR = { primary_culture = telegu primary_culture = tamil } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_oo
+		trigger = { owner = { primary_culture = sinhala } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_pp
 		trigger = { owner = { culture_group = javan_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_bb
-		trigger = { owner = { OR = { culture_group = malay culture_group = wallacean } } }
+		localisation_key = mtui_page_report_owner_or_primary_culture_qq
+		trigger = { owner = { OR = { primary_culture = dayak culture_group = malay } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_cc
+		localisation_key = mtui_page_report_owner_or_primary_culture_rr
+		trigger = { owner = { primary_culture = bugis } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_ss
+		trigger = { owner = { OR = { primary_culture = halmahera primary_culture = moluccan } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_tt
 		trigger = { owner = { culture_group = filipino_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_dd
+		localisation_key = mtui_page_report_owner_or_primary_culture_uu
 		trigger = { owner = { OR = { culture_group = mande_group culture_group = senegambian } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_ee
+		localisation_key = mtui_page_report_owner_or_primary_culture_vv
+		trigger = { owner = { culture_group = abyssinian_group religion_group = muslim } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_ww
 		trigger = { owner = { culture_group = abyssinian_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_ff
+		localisation_key = mtui_page_report_owner_or_primary_culture_xx
 		trigger = { owner = { culture_group = swahili_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_gg
+		localisation_key = mtui_page_report_owner_or_primary_culture_yy
 		trigger = { owner = { culture_group = nahua_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_hh
+		localisation_key = mtui_page_report_owner_or_primary_culture_zz
 		trigger = { owner = { OR = { culture_group = maya culture_group = highland_maya } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_ii
+		localisation_key = mtui_page_report_owner_or_primary_culture_aaa
 		trigger = { owner = { OR = { culture_group = andean_group culture_group = north_central_tradition_group } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_jj
+		localisation_key = mtui_page_report_owner_or_primary_culture_bbb
 		trigger = { owner = { religion_group = muslim } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_kk
-		trigger = { owner = { religion_group = christian } }
+		localisation_key = mtui_page_report_owner_or_primary_culture_ccc
+		trigger = { owner = { OR = { primary_culture = medieval_armenian primary_culture = eastern_armenian } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_ll
+		localisation_key = mtui_page_report_owner_or_primary_culture_ddd
+		trigger = {
+			owner = {
+				OR = {
+					primary_culture = thai
+					primary_culture = lanna
+					primary_culture = laotian
+					primary_culture = sipsong_thai
+				}
+			}
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_eee
+		trigger = { owner = { OR = { primary_culture = shan primary_culture = tai_nua } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_fff
+		trigger = {
+			owner = { OR = { primary_culture = burmese primary_culture = arakanese primary_culture = monic } }
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_ggg
+		trigger = { owner = { primary_culture = yorumba } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_hhh
+		trigger = { owner = { culture_group = akan_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_iii
+		trigger = { owner = { primary_culture = mossi } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_jjj
+		trigger = { owner = { OR = { primary_culture = kongolese primary_culture = bakongo } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_kkk
+		trigger = { owner = { primary_culture = mbundu } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_lll
+		trigger = { owner = { culture_group = purepechan_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_mmm
+		trigger = { owner = { OR = { primary_culture = muisca culture_group = carribean } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_nnn
+		trigger = { owner = { culture_group = mapuchan } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_ooo
+		trigger = { owner = { OR = { primary_culture = iroquois culture_group = east_algonquian } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_ppp
+		trigger = { owner = { culture_group = muskogean } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_qqq
+		trigger = { owner = { primary_culture = hawaian } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_rrr
 	}
 }
 defined_text = {
@@ -5455,80 +5598,111 @@ defined_text = {
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_c
-		trigger = { owner = { culture_group = low_frankish } }
+		trigger = { owner = { primary_culture = frisian } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_d
+		trigger = { owner = { OR = { primary_culture = wallonian primary_culture = frankish } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_e
+		trigger = { owner = { culture_group = low_frankish } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_f
 		trigger = {
 			owner = { OR = { culture_group = scandinavian culture_group = finnic culture_group = finno_ugric } }
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_e
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_g
 		trigger = { owner = { culture_group = gaelic } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_f
-		trigger = {
-			owner = { OR = { culture_group = british culture_group = brythonic culture_group = colonial_british } }
-		}
-	}
-	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_g
-		trigger = { owner = { OR = { culture_group = langue_d_oil culture_group = colonial_french } } }
-	}
-	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_h
-		trigger = { owner = { culture_group = langue_d_oc } }
+		trigger = { owner = { culture_group = colonial_british } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_i
-		trigger = { owner = { OR = { primary_culture = portuguese primary_culture = portuguese_colonial } } }
+		trigger = { owner = { OR = { culture_group = british culture_group = brythonic } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_j
-		trigger = {
-			owner = { OR = { culture_group = iberian culture_group = basque_group culture_group = colonial_spanish } }
-		}
+		trigger = { owner = { OR = { culture_group = langue_d_oil culture_group = colonial_french } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_k
-		trigger = { owner = { culture_group = napolitan } }
+		trigger = { owner = { OR = { primary_culture = arpitan primary_culture = vivaroaupenc } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_l
-		trigger = { owner = { OR = { culture_group = latin culture_group = colonial_latin } } }
+		trigger = { owner = { culture_group = langue_d_oc } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_m
-		trigger = { owner = { culture_group = magyar } }
+		trigger = { owner = { primary_culture = portuguese } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_n
-		trigger = { owner = { OR = { culture_group = west_slavic culture_group = baltic } } }
+		trigger = { owner = { OR = { primary_culture = portuguese_colonial primary_culture = brazilian } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_o
-		trigger = { owner = { culture_group = east_slavic } }
+		trigger = {
+			owner = {
+				OR = { culture_group = iberian culture_group = basque_group culture_group = colonial_spanish }
+				religion_group = christian
+			}
+		}
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_p
-		trigger = { owner = { OR = { culture_group = balkan_slavic culture_group = romanian } } }
+		trigger = { owner = { primary_culture = sardinian } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_q
-		trigger = { owner = { OR = { culture_group = greek_group culture_group = albanese } } }
+		trigger = { owner = { culture_group = napolitan } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_r
-		trigger = { owner = { culture_group = georgian_group } }
+		trigger = { owner = { OR = { culture_group = latin culture_group = colonial_latin } } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_s
-		trigger = { owner = { culture_group = oghuz } }
+		trigger = { owner = { culture_group = magyar } }
 	}
 	text = {
 		localisation_key = mtui_page_report_owner_or_primary_culture_2_t
+		trigger = {
+			owner = { OR = { primary_culture = czech primary_culture = moravian primary_culture = silesian } }
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_u
+		trigger = { owner = { OR = { culture_group = west_slavic culture_group = baltic } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_v
+		trigger = { owner = { culture_group = east_slavic } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_w
+		trigger = { owner = { OR = { culture_group = balkan_slavic culture_group = romanian } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_x
+		trigger = { owner = { OR = { culture_group = greek_group culture_group = albanese } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_y
+		trigger = { owner = { culture_group = georgian_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_z
+		trigger = { owner = { culture_group = oghuz } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_aa
 		trigger = {
 			owner = {
 				OR = {
@@ -5541,11 +5715,31 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_u
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_bb
+		trigger = { owner = { primary_culture = ryukyuan } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_cc
 		trigger = { owner = { OR = { culture_group = japanese_g culture_group = colonial_japanese } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_v
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_dd
+		trigger = {
+			owner = {
+				OR = { primary_culture = jurcen primary_culture = zuchen primary_culture = hulun primary_culture = woji }
+			}
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ee
+		trigger = {
+			owner = {
+				OR = { culture_group = zuqun culture_group = loloish culture_group = rau_group culture_group = bizika_group }
+			}
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ff
 		trigger = {
 			owner = {
 				OR = {
@@ -5559,29 +5753,31 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_w
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_gg
 		trigger = { owner = { culture_group = vietic } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_x
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_hh
 		trigger = { owner = { culture_group = tibetic } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_y
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ii
+		trigger = { owner = { primary_culture = ahom } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_jj
 		trigger = {
 			owner = {
 				OR = {
 					culture_group = hindi
 					culture_group = rajput
-					culture_group = marathi_group
 					culture_group = eastern_aryan
 					culture_group = central_indian
 					culture_group = pahari_group
-					culture_group = dravidian
-					culture_group = elu
 					culture_group = indus_group
 					culture_group = dardic
-					culture_group = assamese_group
+					culture_group = dravidian
+					culture_group = marathi_group
 					culture_group = munda_group
 				}
 				religion_group = muslim
@@ -5589,72 +5785,162 @@ defined_text = {
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_z
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_kk
 		trigger = {
 			owner = {
 				OR = {
 					culture_group = hindi
 					culture_group = rajput
-					culture_group = marathi_group
 					culture_group = eastern_aryan
 					culture_group = central_indian
 					culture_group = pahari_group
-					culture_group = dravidian
-					culture_group = elu
 					culture_group = indus_group
 					culture_group = dardic
-					culture_group = assamese_group
-					culture_group = munda_group
 				}
 			}
 		}
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_aa
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ll
+		trigger = { owner = { culture_group = marathi_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_mm
+		trigger = { owner = { OR = { primary_culture = kannada primary_culture = tuluva } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_nn
+		trigger = { owner = { OR = { primary_culture = telegu primary_culture = tamil } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_oo
+		trigger = { owner = { primary_culture = sinhala } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_pp
 		trigger = { owner = { culture_group = javan_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_bb
-		trigger = { owner = { OR = { culture_group = malay culture_group = wallacean } } }
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_qq
+		trigger = { owner = { OR = { primary_culture = dayak culture_group = malay } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_cc
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_rr
+		trigger = { owner = { primary_culture = bugis } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ss
+		trigger = { owner = { OR = { primary_culture = halmahera primary_culture = moluccan } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_tt
 		trigger = { owner = { culture_group = filipino_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_dd
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_uu
 		trigger = { owner = { OR = { culture_group = mande_group culture_group = senegambian } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_ee
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_vv
+		trigger = { owner = { culture_group = abyssinian_group religion_group = muslim } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ww
 		trigger = { owner = { culture_group = abyssinian_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_ff
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_xx
 		trigger = { owner = { culture_group = swahili_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_gg
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_yy
 		trigger = { owner = { culture_group = nahua_group } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_hh
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_zz
 		trigger = { owner = { OR = { culture_group = maya culture_group = highland_maya } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_ii
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_aaa
 		trigger = { owner = { OR = { culture_group = andean_group culture_group = north_central_tradition_group } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_jj
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_bbb
 		trigger = { owner = { religion_group = muslim } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_kk
-		trigger = { owner = { religion_group = christian } }
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ccc
+		trigger = { owner = { OR = { primary_culture = medieval_armenian primary_culture = eastern_armenian } } }
 	}
 	text = {
-		localisation_key = mtui_page_report_owner_or_primary_culture_2_ll
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ddd
+		trigger = {
+			owner = {
+				OR = {
+					primary_culture = thai
+					primary_culture = lanna
+					primary_culture = laotian
+					primary_culture = sipsong_thai
+				}
+			}
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_eee
+		trigger = { owner = { OR = { primary_culture = shan primary_culture = tai_nua } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_fff
+		trigger = {
+			owner = { OR = { primary_culture = burmese primary_culture = arakanese primary_culture = monic } }
+		}
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ggg
+		trigger = { owner = { primary_culture = yorumba } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_hhh
+		trigger = { owner = { culture_group = akan_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_iii
+		trigger = { owner = { primary_culture = mossi } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_jjj
+		trigger = { owner = { OR = { primary_culture = kongolese primary_culture = bakongo } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_kkk
+		trigger = { owner = { primary_culture = mbundu } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_lll
+		trigger = { owner = { culture_group = purepechan_group } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_mmm
+		trigger = { owner = { OR = { primary_culture = muisca culture_group = carribean } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_nnn
+		trigger = { owner = { culture_group = mapuchan } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ooo
+		trigger = { owner = { OR = { primary_culture = iroquois culture_group = east_algonquian } } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_ppp
+		trigger = { owner = { culture_group = muskogean } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_qqq
+		trigger = { owner = { primary_culture = hawaian } }
+	}
+	text = {
+		localisation_key = mtui_page_report_owner_or_primary_culture_2_rrr
 	}
 }
 defined_text = {
