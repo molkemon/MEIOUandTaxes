@@ -1,0 +1,250 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_mtui_wide_sort_state_116"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_sort_state_116.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_sort_button_90"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_sort_button_90.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_build_unit_bg"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_build_unit_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_build_navy_bg"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_build_navy_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_culture_change_bg"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_culture_change_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_provinceview_bg_large_01fa60"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_provinceview_bg_large_01fa60.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_provinceview_bg_large_01fa60"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_provinceview_bg_large_01fa60.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_provinceview_foreign_bg_large"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_provinceview_foreign_bg_large.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_tab11_head"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_tab11_head.dds"
+		noOfFrames = 13
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_build_unit_entry"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_build_unit_entry.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_build_unit_entry_merc"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_build_unit_entry_merc.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_build_unit_queue"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_build_unit_queue.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_build_unit_queue_merc"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_build_unit_queue_merc.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_build_unit_entry_naval"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_build_unit_entry_naval.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_wide_culture_option"
+		texturefile = "gfx/interface/provinceview/pages/mtui_wide_culture_option.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_year_15x36"
+		texturefile = "gfx/interface/provinceview/pages/year_15x36.dds"
+		noOfFrames = 21
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_hit_15x40"
+		texturefile = "gfx/interface/provinceview/pages/hit_15x40.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_bar_fill_150x10"
+		texturefile = "gfx/interface/provinceview/pages/bar_fill_150x10.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_mtui_page_share_300x12_58a03c_aa2c22"
+		texturefile = "gfx/interface/provinceview/pages/share_300x12_58a03c_aa2c22.dds"
+		noOfFrames = 21
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_hit_300x12"
+		texturefile = "gfx/interface/provinceview/pages/hit_300x12.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_bar_low_70x9"
+		texturefile = "gfx/interface/provinceview/pages/bar_low_70x9.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_mtui_page_share_50x9_cba84a_0e1214"
+		texturefile = "gfx/interface/provinceview/pages/share_50x9_cba84a_0e1214.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_mtui_page_x_overview"
+		texturefile = "gfx/interface/provinceview/pages/x_overview.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_share_380x13_58a03c_aa2c22"
+		texturefile = "gfx/interface/provinceview/pages/share_380x13_58a03c_aa2c22.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_mtui_page_x_economics"
+		texturefile = "gfx/interface/provinceview/pages/x_economics.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_share_86x9_cba84a_0e1214"
+		texturefile = "gfx/interface/provinceview/pages/share_86x9_cba84a_0e1214.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_mtui_page_bar_gold_50x9"
+		texturefile = "gfx/interface/provinceview/pages/bar_gold_50x9.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_mtui_page_year_22x92"
+		texturefile = "gfx/interface/provinceview/pages/year_22x92.dds"
+		noOfFrames = 21
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_hit_22x96"
+		texturefile = "gfx/interface/provinceview/pages/hit_22x96.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_x_military"
+		texturefile = "gfx/interface/provinceview/pages/x_military.dds"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_1"
+		texturefile = "gfx/interface/provinceview/pages/good_1.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_share_184x10_58a03c_aa2c22"
+		texturefile = "gfx/interface/provinceview/pages/share_184x10_58a03c_aa2c22.dds"
+		noOfFrames = 21
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_2"
+		texturefile = "gfx/interface/provinceview/pages/good_2.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_4"
+		texturefile = "gfx/interface/provinceview/pages/good_4.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_5"
+		texturefile = "gfx/interface/provinceview/pages/good_5.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_6"
+		texturefile = "gfx/interface/provinceview/pages/good_6.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_9"
+		texturefile = "gfx/interface/provinceview/pages/good_9.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_10"
+		texturefile = "gfx/interface/provinceview/pages/good_10.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_21"
+		texturefile = "gfx/interface/provinceview/pages/good_21.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_22"
+		texturefile = "gfx/interface/provinceview/pages/good_22.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_23"
+		texturefile = "gfx/interface/provinceview/pages/good_23.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_24"
+		texturefile = "gfx/interface/provinceview/pages/good_24.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_25"
+		texturefile = "gfx/interface/provinceview/pages/good_25.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_good_41"
+		texturefile = "gfx/interface/provinceview/pages/good_41.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_x_trade"
+		texturefile = "gfx/interface/provinceview/pages/x_trade.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_state_bg"
+		texturefile = "gfx/interface/provinceview/pages/state_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_report_bg"
+		texturefile = "gfx/interface/provinceview/pages/report_bg.dds"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_pill_92"
+		texturefile = "gfx/interface/provinceview/pages/pill_92.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_hit_392x23"
+		texturefile = "gfx/interface/provinceview/pages/hit_392x23.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_mtui_page_bar_gold_60x9"
+		texturefile = "gfx/interface/provinceview/pages/bar_gold_60x9.dds"
+		noOfFrames = 21
+	}
+	textSpriteType = {
+		name = "GFX_mtui_page_pill_108"
+		texturefile = "gfx/interface/provinceview/pages/pill_108.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+}

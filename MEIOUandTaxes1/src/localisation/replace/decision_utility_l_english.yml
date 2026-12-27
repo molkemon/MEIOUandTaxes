@@ -90,3 +90,5 @@
   MEC_Expeditions_Decision_pacific_central_america_title: "£074_ledger££expeditions_pacific_central_america£ Expedition to Pacific Central America"
   MEC_Expeditions_Decision_peru_title: "£075_ledger££expeditions_peru£ Expedition to Peru"
   MEC_Expeditions_Decision_chile_title: "£076_ledger_end££expeditions_chile£ Expedition to Chile"
+ UI_Guides_Set_Off_title: "£013_ledger££positive£ §OTooltip guides:§! On"
+ UI_Guides_Set_On_title: "£013_ledger££negative£ §OTooltip guides:§! Off"
