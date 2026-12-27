@@ -80,10 +80,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/provinceview/pages/share_300x12_58a03c_aa2c22.dds"
 		noOfFrames = 21
 	}
-	spriteType = {
-		name = "GFX_mtui_page_share_110x9_cba84a_0e1214"
-		texturefile = "gfx/interface/provinceview/pages/share_110x9_cba84a_0e1214.dds"
-		noOfFrames = 21
+	textSpriteType = {
+		name = "GFX_mtui_page_hit_300x12"
+		texturefile = "gfx/interface/provinceview/pages/hit_300x12.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
 	}
 	spriteType = {
 		name = "GFX_mtui_page_bar_low_70x9"

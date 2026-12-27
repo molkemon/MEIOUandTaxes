@@ -582,6 +582,13 @@ custom_icon = {
 	frame = { number = 2 trigger = { Share_TaxD_Total = { at = 0.5 of = 20 } } }
 	frame = { number = 1 trigger = { always = yes } }
 }
+custom_button = {
+	name = mtui_page_overview_TaxD_Total_row
+	potential = { }
+	tooltip = mtui_page_overview_TaxD_Total_row_tt
+	trigger = { }
+	effect = { }
+}
 custom_text_box = {
 	name = mtui_page_overview_TaxD_TotalLast_2
 	potential = { }
@@ -600,31 +607,6 @@ custom_button = {
 	name = mtui_page_overview_TaxD_Corruption_2
 	potential = { always = no }
 }
-custom_icon = {
-	name = mtui_page_overview_share_taxd_sf_bu_at_19_5_icon
-	potential = { }
-	frame = { number = 21 trigger = { Share_TaxD_SF_BU = { at = 19.5 of = 50 } } }
-	frame = { number = 20 trigger = { Share_TaxD_SF_BU = { at = 18.5 of = 50 } } }
-	frame = { number = 19 trigger = { Share_TaxD_SF_BU = { at = 17.5 of = 50 } } }
-	frame = { number = 18 trigger = { Share_TaxD_SF_BU = { at = 16.5 of = 50 } } }
-	frame = { number = 17 trigger = { Share_TaxD_SF_BU = { at = 15.5 of = 50 } } }
-	frame = { number = 16 trigger = { Share_TaxD_SF_BU = { at = 14.5 of = 50 } } }
-	frame = { number = 15 trigger = { Share_TaxD_SF_BU = { at = 13.5 of = 50 } } }
-	frame = { number = 14 trigger = { Share_TaxD_SF_BU = { at = 12.5 of = 50 } } }
-	frame = { number = 13 trigger = { Share_TaxD_SF_BU = { at = 11.5 of = 50 } } }
-	frame = { number = 12 trigger = { Share_TaxD_SF_BU = { at = 10.5 of = 50 } } }
-	frame = { number = 11 trigger = { Share_TaxD_SF_BU = { at = 9.5 of = 50 } } }
-	frame = { number = 10 trigger = { Share_TaxD_SF_BU = { at = 8.5 of = 50 } } }
-	frame = { number = 9 trigger = { Share_TaxD_SF_BU = { at = 7.5 of = 50 } } }
-	frame = { number = 8 trigger = { Share_TaxD_SF_BU = { at = 6.5 of = 50 } } }
-	frame = { number = 7 trigger = { Share_TaxD_SF_BU = { at = 5.5 of = 50 } } }
-	frame = { number = 6 trigger = { Share_TaxD_SF_BU = { at = 4.5 of = 50 } } }
-	frame = { number = 5 trigger = { Share_TaxD_SF_BU = { at = 3.5 of = 50 } } }
-	frame = { number = 4 trigger = { Share_TaxD_SF_BU = { at = 2.5 of = 50 } } }
-	frame = { number = 3 trigger = { Share_TaxD_SF_BU = { at = 1.5 of = 50 } } }
-	frame = { number = 2 trigger = { Share_TaxD_SF_BU = { at = 0.5 of = 50 } } }
-	frame = { number = 1 trigger = { always = yes } }
-}
 custom_text_box = {
 	name = mtui_page_overview_TaxD_SF_BU_2
 	potential = { }
@@ -632,6 +614,15 @@ custom_text_box = {
 }
 custom_button = {
 	name = mtui_page_overview_TaxD_SF_BU_2
+	potential = { always = no }
+}
+custom_text_box = {
+	name = mtui_page_overview_ProvView_TaxShareSF_2
+	potential = { }
+	tooltip = mtui_page_overview_ProvView_TaxShareSF_2_tt
+}
+custom_button = {
+	name = mtui_page_overview_ProvView_TaxShareSF_2
 	potential = { always = no }
 }
 custom_text_box = {
@@ -643,31 +634,6 @@ custom_button = {
 	name = mtui_page_overview_SF_SpendTaxR_2
 	potential = { always = no }
 }
-custom_icon = {
-	name = mtui_page_overview_share_taxd_re_bu_at_19_5_icon
-	potential = { }
-	frame = { number = 21 trigger = { Share_TaxD_RE_BU = { at = 19.5 of = 50 } } }
-	frame = { number = 20 trigger = { Share_TaxD_RE_BU = { at = 18.5 of = 50 } } }
-	frame = { number = 19 trigger = { Share_TaxD_RE_BU = { at = 17.5 of = 50 } } }
-	frame = { number = 18 trigger = { Share_TaxD_RE_BU = { at = 16.5 of = 50 } } }
-	frame = { number = 17 trigger = { Share_TaxD_RE_BU = { at = 15.5 of = 50 } } }
-	frame = { number = 16 trigger = { Share_TaxD_RE_BU = { at = 14.5 of = 50 } } }
-	frame = { number = 15 trigger = { Share_TaxD_RE_BU = { at = 13.5 of = 50 } } }
-	frame = { number = 14 trigger = { Share_TaxD_RE_BU = { at = 12.5 of = 50 } } }
-	frame = { number = 13 trigger = { Share_TaxD_RE_BU = { at = 11.5 of = 50 } } }
-	frame = { number = 12 trigger = { Share_TaxD_RE_BU = { at = 10.5 of = 50 } } }
-	frame = { number = 11 trigger = { Share_TaxD_RE_BU = { at = 9.5 of = 50 } } }
-	frame = { number = 10 trigger = { Share_TaxD_RE_BU = { at = 8.5 of = 50 } } }
-	frame = { number = 9 trigger = { Share_TaxD_RE_BU = { at = 7.5 of = 50 } } }
-	frame = { number = 8 trigger = { Share_TaxD_RE_BU = { at = 6.5 of = 50 } } }
-	frame = { number = 7 trigger = { Share_TaxD_RE_BU = { at = 5.5 of = 50 } } }
-	frame = { number = 6 trigger = { Share_TaxD_RE_BU = { at = 4.5 of = 50 } } }
-	frame = { number = 5 trigger = { Share_TaxD_RE_BU = { at = 3.5 of = 50 } } }
-	frame = { number = 4 trigger = { Share_TaxD_RE_BU = { at = 2.5 of = 50 } } }
-	frame = { number = 3 trigger = { Share_TaxD_RE_BU = { at = 1.5 of = 50 } } }
-	frame = { number = 2 trigger = { Share_TaxD_RE_BU = { at = 0.5 of = 50 } } }
-	frame = { number = 1 trigger = { always = yes } }
-}
 custom_text_box = {
 	name = mtui_page_overview_TaxD_RE_BU_2
 	potential = { }
@@ -675,6 +641,15 @@ custom_text_box = {
 }
 custom_button = {
 	name = mtui_page_overview_TaxD_RE_BU_2
+	potential = { always = no }
+}
+custom_text_box = {
+	name = mtui_page_overview_ProvView_TaxShareRE_2
+	potential = { }
+	tooltip = mtui_page_overview_ProvView_TaxShareRE_2_tt
+}
+custom_button = {
+	name = mtui_page_overview_ProvView_TaxShareRE_2
 	potential = { always = no }
 }
 custom_text_box = {
@@ -686,31 +661,6 @@ custom_button = {
 	name = mtui_page_overview_RE_SpendTaxR_2
 	potential = { always = no }
 }
-custom_icon = {
-	name = mtui_page_overview_share_taxd_no_bu_at_19_5_icon
-	potential = { }
-	frame = { number = 21 trigger = { Share_TaxD_NO_BU = { at = 19.5 of = 50 } } }
-	frame = { number = 20 trigger = { Share_TaxD_NO_BU = { at = 18.5 of = 50 } } }
-	frame = { number = 19 trigger = { Share_TaxD_NO_BU = { at = 17.5 of = 50 } } }
-	frame = { number = 18 trigger = { Share_TaxD_NO_BU = { at = 16.5 of = 50 } } }
-	frame = { number = 17 trigger = { Share_TaxD_NO_BU = { at = 15.5 of = 50 } } }
-	frame = { number = 16 trigger = { Share_TaxD_NO_BU = { at = 14.5 of = 50 } } }
-	frame = { number = 15 trigger = { Share_TaxD_NO_BU = { at = 13.5 of = 50 } } }
-	frame = { number = 14 trigger = { Share_TaxD_NO_BU = { at = 12.5 of = 50 } } }
-	frame = { number = 13 trigger = { Share_TaxD_NO_BU = { at = 11.5 of = 50 } } }
-	frame = { number = 12 trigger = { Share_TaxD_NO_BU = { at = 10.5 of = 50 } } }
-	frame = { number = 11 trigger = { Share_TaxD_NO_BU = { at = 9.5 of = 50 } } }
-	frame = { number = 10 trigger = { Share_TaxD_NO_BU = { at = 8.5 of = 50 } } }
-	frame = { number = 9 trigger = { Share_TaxD_NO_BU = { at = 7.5 of = 50 } } }
-	frame = { number = 8 trigger = { Share_TaxD_NO_BU = { at = 6.5 of = 50 } } }
-	frame = { number = 7 trigger = { Share_TaxD_NO_BU = { at = 5.5 of = 50 } } }
-	frame = { number = 6 trigger = { Share_TaxD_NO_BU = { at = 4.5 of = 50 } } }
-	frame = { number = 5 trigger = { Share_TaxD_NO_BU = { at = 3.5 of = 50 } } }
-	frame = { number = 4 trigger = { Share_TaxD_NO_BU = { at = 2.5 of = 50 } } }
-	frame = { number = 3 trigger = { Share_TaxD_NO_BU = { at = 1.5 of = 50 } } }
-	frame = { number = 2 trigger = { Share_TaxD_NO_BU = { at = 0.5 of = 50 } } }
-	frame = { number = 1 trigger = { always = yes } }
-}
 custom_text_box = {
 	name = mtui_page_overview_TaxD_NO_BU_2
 	potential = { }
@@ -718,6 +668,15 @@ custom_text_box = {
 }
 custom_button = {
 	name = mtui_page_overview_TaxD_NO_BU_2
+	potential = { always = no }
+}
+custom_text_box = {
+	name = mtui_page_overview_ProvView_TaxShareNO_2
+	potential = { }
+	tooltip = mtui_page_overview_ProvView_TaxShareNO_2_tt
+}
+custom_button = {
+	name = mtui_page_overview_ProvView_TaxShareNO_2
 	potential = { always = no }
 }
 custom_text_box = {
@@ -729,31 +688,6 @@ custom_button = {
 	name = mtui_page_overview_NO_SpendTaxR_2
 	potential = { always = no }
 }
-custom_icon = {
-	name = mtui_page_overview_share_taxd_cl_bu_at_19_5_icon
-	potential = { }
-	frame = { number = 21 trigger = { Share_TaxD_CL_BU = { at = 19.5 of = 50 } } }
-	frame = { number = 20 trigger = { Share_TaxD_CL_BU = { at = 18.5 of = 50 } } }
-	frame = { number = 19 trigger = { Share_TaxD_CL_BU = { at = 17.5 of = 50 } } }
-	frame = { number = 18 trigger = { Share_TaxD_CL_BU = { at = 16.5 of = 50 } } }
-	frame = { number = 17 trigger = { Share_TaxD_CL_BU = { at = 15.5 of = 50 } } }
-	frame = { number = 16 trigger = { Share_TaxD_CL_BU = { at = 14.5 of = 50 } } }
-	frame = { number = 15 trigger = { Share_TaxD_CL_BU = { at = 13.5 of = 50 } } }
-	frame = { number = 14 trigger = { Share_TaxD_CL_BU = { at = 12.5 of = 50 } } }
-	frame = { number = 13 trigger = { Share_TaxD_CL_BU = { at = 11.5 of = 50 } } }
-	frame = { number = 12 trigger = { Share_TaxD_CL_BU = { at = 10.5 of = 50 } } }
-	frame = { number = 11 trigger = { Share_TaxD_CL_BU = { at = 9.5 of = 50 } } }
-	frame = { number = 10 trigger = { Share_TaxD_CL_BU = { at = 8.5 of = 50 } } }
-	frame = { number = 9 trigger = { Share_TaxD_CL_BU = { at = 7.5 of = 50 } } }
-	frame = { number = 8 trigger = { Share_TaxD_CL_BU = { at = 6.5 of = 50 } } }
-	frame = { number = 7 trigger = { Share_TaxD_CL_BU = { at = 5.5 of = 50 } } }
-	frame = { number = 6 trigger = { Share_TaxD_CL_BU = { at = 4.5 of = 50 } } }
-	frame = { number = 5 trigger = { Share_TaxD_CL_BU = { at = 3.5 of = 50 } } }
-	frame = { number = 4 trigger = { Share_TaxD_CL_BU = { at = 2.5 of = 50 } } }
-	frame = { number = 3 trigger = { Share_TaxD_CL_BU = { at = 1.5 of = 50 } } }
-	frame = { number = 2 trigger = { Share_TaxD_CL_BU = { at = 0.5 of = 50 } } }
-	frame = { number = 1 trigger = { always = yes } }
-}
 custom_text_box = {
 	name = mtui_page_overview_TaxD_CL_BU_2
 	potential = { }
@@ -761,6 +695,15 @@ custom_text_box = {
 }
 custom_button = {
 	name = mtui_page_overview_TaxD_CL_BU_2
+	potential = { always = no }
+}
+custom_text_box = {
+	name = mtui_page_overview_ProvView_TaxShareCL_2
+	potential = { }
+	tooltip = mtui_page_overview_ProvView_TaxShareCL_2_tt
+}
+custom_button = {
+	name = mtui_page_overview_ProvView_TaxShareCL_2
 	potential = { always = no }
 }
 custom_text_box = {
@@ -772,31 +715,6 @@ custom_button = {
 	name = mtui_page_overview_CL_SpendTaxR_2
 	potential = { always = no }
 }
-custom_icon = {
-	name = mtui_page_overview_share_taxd_bg_bu_at_19_5_icon
-	potential = { }
-	frame = { number = 21 trigger = { Share_TaxD_BG_BU = { at = 19.5 of = 50 } } }
-	frame = { number = 20 trigger = { Share_TaxD_BG_BU = { at = 18.5 of = 50 } } }
-	frame = { number = 19 trigger = { Share_TaxD_BG_BU = { at = 17.5 of = 50 } } }
-	frame = { number = 18 trigger = { Share_TaxD_BG_BU = { at = 16.5 of = 50 } } }
-	frame = { number = 17 trigger = { Share_TaxD_BG_BU = { at = 15.5 of = 50 } } }
-	frame = { number = 16 trigger = { Share_TaxD_BG_BU = { at = 14.5 of = 50 } } }
-	frame = { number = 15 trigger = { Share_TaxD_BG_BU = { at = 13.5 of = 50 } } }
-	frame = { number = 14 trigger = { Share_TaxD_BG_BU = { at = 12.5 of = 50 } } }
-	frame = { number = 13 trigger = { Share_TaxD_BG_BU = { at = 11.5 of = 50 } } }
-	frame = { number = 12 trigger = { Share_TaxD_BG_BU = { at = 10.5 of = 50 } } }
-	frame = { number = 11 trigger = { Share_TaxD_BG_BU = { at = 9.5 of = 50 } } }
-	frame = { number = 10 trigger = { Share_TaxD_BG_BU = { at = 8.5 of = 50 } } }
-	frame = { number = 9 trigger = { Share_TaxD_BG_BU = { at = 7.5 of = 50 } } }
-	frame = { number = 8 trigger = { Share_TaxD_BG_BU = { at = 6.5 of = 50 } } }
-	frame = { number = 7 trigger = { Share_TaxD_BG_BU = { at = 5.5 of = 50 } } }
-	frame = { number = 6 trigger = { Share_TaxD_BG_BU = { at = 4.5 of = 50 } } }
-	frame = { number = 5 trigger = { Share_TaxD_BG_BU = { at = 3.5 of = 50 } } }
-	frame = { number = 4 trigger = { Share_TaxD_BG_BU = { at = 2.5 of = 50 } } }
-	frame = { number = 3 trigger = { Share_TaxD_BG_BU = { at = 1.5 of = 50 } } }
-	frame = { number = 2 trigger = { Share_TaxD_BG_BU = { at = 0.5 of = 50 } } }
-	frame = { number = 1 trigger = { always = yes } }
-}
 custom_text_box = {
 	name = mtui_page_overview_TaxD_BG_BU_2
 	potential = { }
@@ -807,12 +725,48 @@ custom_button = {
 	potential = { always = no }
 }
 custom_text_box = {
+	name = mtui_page_overview_ProvView_TaxShareBG_2
+	potential = { }
+	tooltip = mtui_page_overview_ProvView_TaxShareBG_2_tt
+}
+custom_button = {
+	name = mtui_page_overview_ProvView_TaxShareBG_2
+	potential = { always = no }
+}
+custom_text_box = {
 	name = mtui_page_overview_BG_SpendTaxR_2
 	potential = { }
 	tooltip = mtui_page_overview_BG_SpendTaxR_2_tt
 }
 custom_button = {
 	name = mtui_page_overview_BG_SpendTaxR_2
+	potential = { always = no }
+}
+custom_text_box = {
+	name = mtui_page_overview_trade_goods
+	potential = { }
+	tooltip = mtui_page_overview_trade_goods_tt
+}
+custom_button = {
+	name = mtui_page_overview_trade_goods
+	potential = { always = no }
+}
+custom_text_box = {
+	name = mtui_page_overview_ProvView_TaxOther_2
+	potential = { }
+	tooltip = mtui_page_overview_ProvView_TaxOther_2_tt
+}
+custom_button = {
+	name = mtui_page_overview_ProvView_TaxOther_2
+	potential = { always = no }
+}
+custom_text_box = {
+	name = mtui_page_overview_ProvView_TaxShareOther_2
+	potential = { }
+	tooltip = mtui_page_overview_ProvView_TaxShareOther_2_tt
+}
+custom_button = {
+	name = mtui_page_overview_ProvView_TaxShareOther_2
 	potential = { always = no }
 }
 custom_text_box = {

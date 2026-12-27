@@ -8,6 +8,18 @@ ProvView_Refresh = {
 	change_key = { lhs = TaxD_ClassSum which = TaxD_NO_BU }
 	change_key = { lhs = TaxD_ClassSum which = TaxD_CL_BU }
 	change_key = { lhs = TaxD_ClassSum which = TaxD_BG_BU }
+	# who pays, in percent of all taxes; Other = what no class pays (tolls, goods, the state's own property) and the nomads
+	set_key = { lhs = Tmp_9 which = TaxD_Direct }
+	change_key = { lhs = Tmp_9 which = TaxD_Indirect }
+	set_key = { lhs = ProvView_TaxOther which = Tmp_9 }
+	subtract_key = { lhs = ProvView_TaxOther which = TaxD_ClassSum }
+	change_key = { lhs = ProvView_TaxOther which = TaxD_NM_BU }
+	ProvView_TaxShare = { who = SF key = TaxD_SF_BU }
+	ProvView_TaxShare = { who = RE key = TaxD_RE_BU }
+	ProvView_TaxShare = { who = NO key = TaxD_NO_BU }
+	ProvView_TaxShare = { who = CL key = TaxD_CL_BU }
+	ProvView_TaxShare = { who = BG key = TaxD_BG_BU }
+	ProvView_TaxShare = { who = Other key = ProvView_TaxOther }
 	# townsfolk who can work less the hands the workshops need
 	set_key = { lhs = ProvView_TownHands which = WK_RE }
 	subtract_key = { lhs = ProvView_TownHands which = Class_ULLaborTotal }
@@ -18,6 +30,11 @@ ProvView_Refresh = {
 	ProvView_LoyChange = { estate = NO }
 	ProvView_LoyChange = { estate = BG }
 	ProvView_LoyChange = { estate = CL }
+}
+# Tmp_9 = all taxes
+ProvView_TaxShare = {
+	set_key = { lhs = ProvView_TaxShare$who$ which = $key$ }
+	Atlas_Share = { key = ProvView_TaxShare$who$ total = Tmp_9 }
 }
 # Last change of the loyalty with the yearly bonuses Prov_DoLoy adds on top
 ProvView_LoyChange = {

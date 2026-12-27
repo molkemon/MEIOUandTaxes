@@ -2632,7 +2632,7 @@ guiTypes = {
 			
 			instantTextBoxType = {
 				name = "tradepower1"
-				position = { x = 561 y = 494 }
+				position = { x = 561 y = 497 }
 				textureFile = ""
 				font = "vic_18"
 				borderSize = { x = 2 y = 2 }
@@ -2645,7 +2645,7 @@ guiTypes = {
 			
 			instantTextBoxType = {
 				name = "tradepower_value"
-				position = { x = 597 y = 494 }
+				position = { x = 597 y = 497 }
 				textureFile = ""
 				font = "vic_18"
 				borderSize = { x = 2 y = 2 }
@@ -2670,7 +2670,7 @@ guiTypes = {
 
 			instantTextBoxType = {
 				name = "tradevalue"
-				position = { x = 561 y = 476 }
+				position = { x = 561 y = 479 }
 				textureFile = ""
 				font = "vic_18"
 				borderSize = { x = 2 y = 2 }
@@ -2683,7 +2683,7 @@ guiTypes = {
 			
 			instantTextBoxType = {
 				name = "tradevalue_value"
-				position = { x = 597 y = 476 }
+				position = { x = 597 y = 479 }
 				textureFile = ""
 				font = "vic_18"
 				borderSize = { x = 2 y = 2 }
@@ -3542,7 +3542,7 @@ guiTypes = {
 				quadTextureSprite = "button_type_1"
 				buttonFont = "vic_18"
 				buttonText = "NAME"
-				position = { x = 345 y = 475 }
+				position = { x = 345 y = 478 }
 			}
 
 
@@ -3558,21 +3558,21 @@ guiTypes = {
 			{
 				name ="trade_pie"
 				spriteType = "GFX_trade_power_chart_small"
-				position = { x = 524 y = 467 }
+				position = { x = 524 y = 470 }
 			}
 
 			iconType =
 			{
 				name ="trade_pie_overlay"
 				spriteType = "GFX_provinceView_chart_overlay"
-				position = { x = 495 y = 462 }
+				position = { x = 495 y = 465 }
 			}
 
 			guiButtonType =
 			{
 				name ="trade_shield"
 				quadTextureSprite = "GFX_shield_mini_26"
-				position = { x = 510 y = 489 }
+				position = { x = 510 y = 492 }
 			}
 			
 			
@@ -4777,6 +4777,12 @@ guiTypes = {
 					scripted = yes
 					alwaystransparent = yes
 				}
+				guiButtonType = {
+					name = "mtui_page_overview_TaxD_Total_row"
+					quadTextureSprite = "GFX_mtui_page_hit_300x12"
+					position = { x = 347 y = 292 }
+					scripted = yes
+				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_TaxD_TotalLast_2"
 					scripted = yes
@@ -4815,23 +4821,35 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_ducats_l"
-					position = { x = 529 y = 324 }
+					position = { x = 431 y = 324 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_ducats_l"
-					maxWidth = 60
+					maxWidth = 58
 					maxHeight = 18
 					format = right
 					fixedsize = yes
 					alwaystransparent = yes
 				}
 				instantTextBoxType = {
-					name = "mtui_page_overview_all_dues_l"
-					position = { x = 593 y = 324 }
+					name = "mtui_page_overview_of_all_taxes_l"
+					position = { x = 481 y = 324 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
-					text = "mtui_page_overview_all_dues_l"
-					maxWidth = 54
+					text = "mtui_page_overview_of_all_taxes_l"
+					maxWidth = 76
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+					alwaystransparent = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_of_their_income_l"
+					position = { x = 543 y = 324 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = "mtui_page_overview_of_their_income_l"
+					maxWidth = 104
 					maxHeight = 18
 					format = right
 					fixedsize = yes
@@ -4839,31 +4857,36 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_peasants_l_2"
-					position = { x = 348 y = 340 }
+					position = { x = 348 y = 339 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_peasants_l_2"
-					maxWidth = 70
+					maxWidth = 84
 					maxHeight = 18
 					format = left
 					fixedsize = yes
 					alwaystransparent = yes
 				}
-				iconType = {
-					name = "mtui_page_overview_share_taxd_sf_bu_at_19_5_icon"
-					spriteType = "GFX_mtui_page_share_110x9_cba84a_0e1214"
-					position = { x = 417 y = 346 }
-					scripted = yes
-					alwaystransparent = yes
-				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_TaxD_SF_BU_2"
 					scripted = yes
-					position = { x = 529 y = 340 }
+					position = { x = 431 y = 339 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 60
+					maxWidth = 58
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_ProvView_TaxShareSF_2"
+					scripted = yes
+					position = { x = 491 y = 339 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 66
 					maxHeight = 18
 					format = right
 					fixedsize = yes
@@ -4871,42 +4894,47 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_SF_SpendTaxR_2"
 					scripted = yes
-					position = { x = 593 y = 340 }
+					position = { x = 563 y = 339 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 54
+					maxWidth = 84
 					maxHeight = 18
 					format = right
 					fixedsize = yes
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_residents_l_2"
-					position = { x = 348 y = 357 }
+					position = { x = 348 y = 354 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_residents_l_2"
-					maxWidth = 70
+					maxWidth = 84
 					maxHeight = 18
 					format = left
 					fixedsize = yes
 					alwaystransparent = yes
 				}
-				iconType = {
-					name = "mtui_page_overview_share_taxd_re_bu_at_19_5_icon"
-					spriteType = "GFX_mtui_page_share_110x9_cba84a_0e1214"
-					position = { x = 417 y = 363 }
-					scripted = yes
-					alwaystransparent = yes
-				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_TaxD_RE_BU_2"
 					scripted = yes
-					position = { x = 529 y = 357 }
+					position = { x = 431 y = 354 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 60
+					maxWidth = 58
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_ProvView_TaxShareRE_2"
+					scripted = yes
+					position = { x = 491 y = 354 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 66
 					maxHeight = 18
 					format = right
 					fixedsize = yes
@@ -4914,42 +4942,47 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_RE_SpendTaxR_2"
 					scripted = yes
-					position = { x = 593 y = 357 }
+					position = { x = 563 y = 354 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 54
+					maxWidth = 84
 					maxHeight = 18
 					format = right
 					fixedsize = yes
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_nobles_l"
-					position = { x = 348 y = 374 }
+					position = { x = 348 y = 369 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_nobles_l"
-					maxWidth = 70
+					maxWidth = 84
 					maxHeight = 18
 					format = left
 					fixedsize = yes
 					alwaystransparent = yes
 				}
-				iconType = {
-					name = "mtui_page_overview_share_taxd_no_bu_at_19_5_icon"
-					spriteType = "GFX_mtui_page_share_110x9_cba84a_0e1214"
-					position = { x = 417 y = 380 }
-					scripted = yes
-					alwaystransparent = yes
-				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_TaxD_NO_BU_2"
 					scripted = yes
-					position = { x = 529 y = 374 }
+					position = { x = 431 y = 369 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 60
+					maxWidth = 58
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_ProvView_TaxShareNO_2"
+					scripted = yes
+					position = { x = 491 y = 369 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 66
 					maxHeight = 18
 					format = right
 					fixedsize = yes
@@ -4957,42 +4990,47 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_NO_SpendTaxR_2"
 					scripted = yes
-					position = { x = 593 y = 374 }
+					position = { x = 563 y = 369 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 54
+					maxWidth = 84
 					maxHeight = 18
 					format = right
 					fixedsize = yes
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_clergy_l"
-					position = { x = 348 y = 391 }
+					position = { x = 348 y = 384 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_clergy_l"
-					maxWidth = 70
+					maxWidth = 84
 					maxHeight = 18
 					format = left
 					fixedsize = yes
 					alwaystransparent = yes
 				}
-				iconType = {
-					name = "mtui_page_overview_share_taxd_cl_bu_at_19_5_icon"
-					spriteType = "GFX_mtui_page_share_110x9_cba84a_0e1214"
-					position = { x = 417 y = 397 }
-					scripted = yes
-					alwaystransparent = yes
-				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_TaxD_CL_BU_2"
 					scripted = yes
-					position = { x = 529 y = 391 }
+					position = { x = 431 y = 384 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 60
+					maxWidth = 58
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_ProvView_TaxShareCL_2"
+					scripted = yes
+					position = { x = 491 y = 384 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 66
 					maxHeight = 18
 					format = right
 					fixedsize = yes
@@ -5000,42 +5038,47 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_CL_SpendTaxR_2"
 					scripted = yes
-					position = { x = 593 y = 391 }
+					position = { x = 563 y = 384 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 54
+					maxWidth = 84
 					maxHeight = 18
 					format = right
 					fixedsize = yes
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_burghers_l"
-					position = { x = 348 y = 408 }
+					position = { x = 348 y = 399 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_burghers_l"
-					maxWidth = 70
+					maxWidth = 84
 					maxHeight = 18
 					format = left
 					fixedsize = yes
 					alwaystransparent = yes
 				}
-				iconType = {
-					name = "mtui_page_overview_share_taxd_bg_bu_at_19_5_icon"
-					spriteType = "GFX_mtui_page_share_110x9_cba84a_0e1214"
-					position = { x = 417 y = 414 }
-					scripted = yes
-					alwaystransparent = yes
-				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_TaxD_BG_BU_2"
 					scripted = yes
-					position = { x = 529 y = 408 }
+					position = { x = 431 y = 399 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 60
+					maxWidth = 58
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_ProvView_TaxShareBG_2"
+					scripted = yes
+					position = { x = 491 y = 399 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 66
 					maxHeight = 18
 					format = right
 					fixedsize = yes
@@ -5043,18 +5086,66 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_BG_SpendTaxR_2"
 					scripted = yes
-					position = { x = 593 y = 408 }
+					position = { x = 563 y = 399 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
-					maxWidth = 54
+					maxWidth = 84
 					maxHeight = 18
 					format = right
 					fixedsize = yes
 				}
 				instantTextBoxType = {
+					name = "mtui_page_overview_trade_goods"
+					scripted = yes
+					position = { x = 348 y = 414 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 84
+					maxHeight = 18
+					format = left
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_ProvView_TaxOther_2"
+					scripted = yes
+					position = { x = 431 y = 414 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 58
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_ProvView_TaxShareOther_2"
+					scripted = yes
+					position = { x = 491 y = 414 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = ""
+					maxWidth = 66
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+				}
+				instantTextBoxType = {
+					name = "mtui_page_overview_x_l"
+					position = { x = 563 y = 414 }
+					font = "vic_18"
+					borderSize = { x = 0 y = 0 }
+					text = "mtui_page_overview_x_l"
+					maxWidth = 84
+					maxHeight = 18
+					format = right
+					fixedsize = yes
+					alwaystransparent = yes
+				}
+				instantTextBoxType = {
 					name = "mtui_page_overview_resources_l"
-					position = { x = 348 y = 429 }
+					position = { x = 348 y = 432 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_resources_l"
@@ -5067,7 +5158,7 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_Building_ResourcesGross_3"
 					scripted = yes
-					position = { x = 422 y = 429 }
+					position = { x = 422 y = 432 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
@@ -5078,7 +5169,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_workshops_l"
-					position = { x = 502 y = 429 }
+					position = { x = 502 y = 432 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_workshops_l"
@@ -5091,7 +5182,7 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_Building_IndustrialGross_3"
 					scripted = yes
-					position = { x = 576 y = 429 }
+					position = { x = 576 y = 432 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
@@ -5102,7 +5193,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_learning_l"
-					position = { x = 348 y = 446 }
+					position = { x = 348 y = 449 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_learning_l"
@@ -5115,7 +5206,7 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_Building_AcademicGross_3"
 					scripted = yes
-					position = { x = 422 y = 446 }
+					position = { x = 422 y = 449 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""
@@ -5126,7 +5217,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "mtui_page_overview_trade_l"
-					position = { x = 502 y = 446 }
+					position = { x = 502 y = 449 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = "mtui_page_overview_trade_l"
@@ -5139,7 +5230,7 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "mtui_page_overview_Building_CommercialGross_3"
 					scripted = yes
-					position = { x = 576 y = 446 }
+					position = { x = 576 y = 449 }
 					font = "vic_18"
 					borderSize = { x = 0 y = 0 }
 					text = ""

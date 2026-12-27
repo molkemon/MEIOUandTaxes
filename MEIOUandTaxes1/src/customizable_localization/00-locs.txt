@@ -164649,91 +164649,16 @@ defined_text = {
         localisation_key = GVN_41
     }
 }defined_text = {
-    name = GVN_UNUSED_InternalVolume_Import_Slot3
-    random = no
-    text = {
-        localisation_key = GV_N
-        trigger = {
-            check_variable = { which = ovb value = 0 }
-        }
-    }
-}
-
-defined_text = {
-    name = GVL_UNUSED_InternalVolume_Import_Slot3
-    random = no
-    text = {
-        localisation_key = GVL_0
-        trigger = {
-            OR = {
-                check_variable = { which = ovb value = 10000 }
-                NOT = { check_variable = { which = ovb value = -10000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_1
-        trigger = {
-            OR = {
-                check_variable = { which = ovb value = 1000 }
-                NOT = { check_variable = { which = ovb value = -1000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_2
-        trigger = {
-            OR = {
-                check_variable = { which = ovb value = 100 }
-                NOT = { check_variable = { which = ovb value = -100 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_3
-        trigger = {
-            OR = {
-                check_variable = { which = ovb value = 10 }
-                NOT = { check_variable = { which = ovb value = -10 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_4
-    }
-}
-defined_text = {
-    name = GVR_UNUSED_InternalVolume_Import_Slot3
-    random = no
-    text = {
-        localisation_key = GVR_11
-        trigger = {
-            variable_arithmetic_trigger = {
-                export_to_variable = { which = temp value = religion }
-                subtract_variable = { which = temp which = temp }
-                change_variable = { which = temp which = ovb }
-                multiply_variable = { which = temp value = 0.001 }
-                multiply_variable = { which = temp value = 1000 }
-                subtract_variable = { which = temp which = ovb }
-                is_variable_equal = { which = temp value = 0 }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVR_0
-    }
-}
-defined_text = {
-    name = GV_UNUSED_InternalVolume_Import_Slot3
+    name = GV_ProvView_TaxOther
     random = no
     text = {
         trigger = {
             NOT = { is_variable_equal = { which = ovb value = 0 } }
         }
-        localisation_key = GV_UNUSED_InternalVolume_Import_Slot3
+        localisation_key = GV_ProvView_TaxOther
     }
     text = {
-        localisation_key = GVN_41
+        localisation_key = GV_0
     }
 }defined_text = {
     name = GVN_InternalVolume_Import_Slot4
@@ -164823,91 +164748,16 @@ defined_text = {
         localisation_key = GVN_41
     }
 }defined_text = {
-    name = GVN_UNUSED_InternalVolume_Import_Slot5
-    random = no
-    text = {
-        localisation_key = GV_N
-        trigger = {
-            check_variable = { which = ovd value = 0 }
-        }
-    }
-}
-
-defined_text = {
-    name = GVL_UNUSED_InternalVolume_Import_Slot5
-    random = no
-    text = {
-        localisation_key = GVL_0
-        trigger = {
-            OR = {
-                check_variable = { which = ovd value = 10000 }
-                NOT = { check_variable = { which = ovd value = -10000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_1
-        trigger = {
-            OR = {
-                check_variable = { which = ovd value = 1000 }
-                NOT = { check_variable = { which = ovd value = -1000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_2
-        trigger = {
-            OR = {
-                check_variable = { which = ovd value = 100 }
-                NOT = { check_variable = { which = ovd value = -100 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_3
-        trigger = {
-            OR = {
-                check_variable = { which = ovd value = 10 }
-                NOT = { check_variable = { which = ovd value = -10 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_4
-    }
-}
-defined_text = {
-    name = GVR_UNUSED_InternalVolume_Import_Slot5
-    random = no
-    text = {
-        localisation_key = GVR_11
-        trigger = {
-            variable_arithmetic_trigger = {
-                export_to_variable = { which = temp value = religion }
-                subtract_variable = { which = temp which = temp }
-                change_variable = { which = temp which = ovd }
-                multiply_variable = { which = temp value = 0.001 }
-                multiply_variable = { which = temp value = 1000 }
-                subtract_variable = { which = temp which = ovd }
-                is_variable_equal = { which = temp value = 0 }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVR_0
-    }
-}
-defined_text = {
-    name = GV_UNUSED_InternalVolume_Import_Slot5
+    name = GV_ProvView_TaxShareSF
     random = no
     text = {
         trigger = {
             NOT = { is_variable_equal = { which = ovd value = 0 } }
         }
-        localisation_key = GV_UNUSED_InternalVolume_Import_Slot5
+        localisation_key = GV_ProvView_TaxShareSF
     }
     text = {
-        localisation_key = GVN_41
+        localisation_key = GV_0
     }
 }defined_text = {
     name = GVN_InternalVolume_Import_Slot6
@@ -164997,91 +164847,16 @@ defined_text = {
         localisation_key = GVN_41
     }
 }defined_text = {
-    name = GVN_UNUSED_InternalVolume_Import_Slot7
-    random = no
-    text = {
-        localisation_key = GV_N
-        trigger = {
-            check_variable = { which = ovf value = 0 }
-        }
-    }
-}
-
-defined_text = {
-    name = GVL_UNUSED_InternalVolume_Import_Slot7
-    random = no
-    text = {
-        localisation_key = GVL_0
-        trigger = {
-            OR = {
-                check_variable = { which = ovf value = 10000 }
-                NOT = { check_variable = { which = ovf value = -10000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_1
-        trigger = {
-            OR = {
-                check_variable = { which = ovf value = 1000 }
-                NOT = { check_variable = { which = ovf value = -1000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_2
-        trigger = {
-            OR = {
-                check_variable = { which = ovf value = 100 }
-                NOT = { check_variable = { which = ovf value = -100 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_3
-        trigger = {
-            OR = {
-                check_variable = { which = ovf value = 10 }
-                NOT = { check_variable = { which = ovf value = -10 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_4
-    }
-}
-defined_text = {
-    name = GVR_UNUSED_InternalVolume_Import_Slot7
-    random = no
-    text = {
-        localisation_key = GVR_11
-        trigger = {
-            variable_arithmetic_trigger = {
-                export_to_variable = { which = temp value = religion }
-                subtract_variable = { which = temp which = temp }
-                change_variable = { which = temp which = ovf }
-                multiply_variable = { which = temp value = 0.001 }
-                multiply_variable = { which = temp value = 1000 }
-                subtract_variable = { which = temp which = ovf }
-                is_variable_equal = { which = temp value = 0 }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVR_0
-    }
-}
-defined_text = {
-    name = GV_UNUSED_InternalVolume_Import_Slot7
+    name = GV_ProvView_TaxShareRE
     random = no
     text = {
         trigger = {
             NOT = { is_variable_equal = { which = ovf value = 0 } }
         }
-        localisation_key = GV_UNUSED_InternalVolume_Import_Slot7
+        localisation_key = GV_ProvView_TaxShareRE
     }
     text = {
-        localisation_key = GVN_41
+        localisation_key = GV_0
     }
 }defined_text = {
     name = GVN_InternalVolume_Import_Slot8
@@ -165171,91 +164946,16 @@ defined_text = {
         localisation_key = GVN_41
     }
 }defined_text = {
-    name = GVN_UNUSED_InternalVolume_Import_Slot9
-    random = no
-    text = {
-        localisation_key = GV_N
-        trigger = {
-            check_variable = { which = ovh value = 0 }
-        }
-    }
-}
-
-defined_text = {
-    name = GVL_UNUSED_InternalVolume_Import_Slot9
-    random = no
-    text = {
-        localisation_key = GVL_0
-        trigger = {
-            OR = {
-                check_variable = { which = ovh value = 10000 }
-                NOT = { check_variable = { which = ovh value = -10000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_1
-        trigger = {
-            OR = {
-                check_variable = { which = ovh value = 1000 }
-                NOT = { check_variable = { which = ovh value = -1000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_2
-        trigger = {
-            OR = {
-                check_variable = { which = ovh value = 100 }
-                NOT = { check_variable = { which = ovh value = -100 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_3
-        trigger = {
-            OR = {
-                check_variable = { which = ovh value = 10 }
-                NOT = { check_variable = { which = ovh value = -10 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_4
-    }
-}
-defined_text = {
-    name = GVR_UNUSED_InternalVolume_Import_Slot9
-    random = no
-    text = {
-        localisation_key = GVR_11
-        trigger = {
-            variable_arithmetic_trigger = {
-                export_to_variable = { which = temp value = religion }
-                subtract_variable = { which = temp which = temp }
-                change_variable = { which = temp which = ovh }
-                multiply_variable = { which = temp value = 0.001 }
-                multiply_variable = { which = temp value = 1000 }
-                subtract_variable = { which = temp which = ovh }
-                is_variable_equal = { which = temp value = 0 }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVR_0
-    }
-}
-defined_text = {
-    name = GV_UNUSED_InternalVolume_Import_Slot9
+    name = GV_ProvView_TaxShareNO
     random = no
     text = {
         trigger = {
             NOT = { is_variable_equal = { which = ovh value = 0 } }
         }
-        localisation_key = GV_UNUSED_InternalVolume_Import_Slot9
+        localisation_key = GV_ProvView_TaxShareNO
     }
     text = {
-        localisation_key = GVN_41
+        localisation_key = GV_0
     }
 }defined_text = {
     name = GVN_InternalVolume_Import_Slot10
@@ -167151,178 +166851,28 @@ defined_text = {
         localisation_key = GVN_41
     }
 }defined_text = {
-    name = GVN_UNUSED_InternalVolume_Export_Slot3
-    random = no
-    text = {
-        localisation_key = GV_N
-        trigger = {
-            check_variable = { which = owv value = 0 }
-        }
-    }
-}
-
-defined_text = {
-    name = GVL_UNUSED_InternalVolume_Export_Slot3
-    random = no
-    text = {
-        localisation_key = GVL_0
-        trigger = {
-            OR = {
-                check_variable = { which = owv value = 10000 }
-                NOT = { check_variable = { which = owv value = -10000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_1
-        trigger = {
-            OR = {
-                check_variable = { which = owv value = 1000 }
-                NOT = { check_variable = { which = owv value = -1000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_2
-        trigger = {
-            OR = {
-                check_variable = { which = owv value = 100 }
-                NOT = { check_variable = { which = owv value = -100 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_3
-        trigger = {
-            OR = {
-                check_variable = { which = owv value = 10 }
-                NOT = { check_variable = { which = owv value = -10 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_4
-    }
-}
-defined_text = {
-    name = GVR_UNUSED_InternalVolume_Export_Slot3
-    random = no
-    text = {
-        localisation_key = GVR_11
-        trigger = {
-            variable_arithmetic_trigger = {
-                export_to_variable = { which = temp value = religion }
-                subtract_variable = { which = temp which = temp }
-                change_variable = { which = temp which = owv }
-                multiply_variable = { which = temp value = 0.001 }
-                multiply_variable = { which = temp value = 1000 }
-                subtract_variable = { which = temp which = owv }
-                is_variable_equal = { which = temp value = 0 }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVR_0
-    }
-}
-defined_text = {
-    name = GV_UNUSED_InternalVolume_Export_Slot3
+    name = GV_ProvView_TaxShareCL
     random = no
     text = {
         trigger = {
             NOT = { is_variable_equal = { which = owv value = 0 } }
         }
-        localisation_key = GV_UNUSED_InternalVolume_Export_Slot3
+        localisation_key = GV_ProvView_TaxShareCL
     }
     text = {
-        localisation_key = GVN_41
+        localisation_key = GV_0
     }
 }defined_text = {
-    name = GVN_UNUSED_InternalVolume_Export_Slot4
-    random = no
-    text = {
-        localisation_key = GV_N
-        trigger = {
-            check_variable = { which = oww value = 0 }
-        }
-    }
-}
-
-defined_text = {
-    name = GVL_UNUSED_InternalVolume_Export_Slot4
-    random = no
-    text = {
-        localisation_key = GVL_0
-        trigger = {
-            OR = {
-                check_variable = { which = oww value = 10000 }
-                NOT = { check_variable = { which = oww value = -10000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_1
-        trigger = {
-            OR = {
-                check_variable = { which = oww value = 1000 }
-                NOT = { check_variable = { which = oww value = -1000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_2
-        trigger = {
-            OR = {
-                check_variable = { which = oww value = 100 }
-                NOT = { check_variable = { which = oww value = -100 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_3
-        trigger = {
-            OR = {
-                check_variable = { which = oww value = 10 }
-                NOT = { check_variable = { which = oww value = -10 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_4
-    }
-}
-defined_text = {
-    name = GVR_UNUSED_InternalVolume_Export_Slot4
-    random = no
-    text = {
-        localisation_key = GVR_11
-        trigger = {
-            variable_arithmetic_trigger = {
-                export_to_variable = { which = temp value = religion }
-                subtract_variable = { which = temp which = temp }
-                change_variable = { which = temp which = oww }
-                multiply_variable = { which = temp value = 0.001 }
-                multiply_variable = { which = temp value = 1000 }
-                subtract_variable = { which = temp which = oww }
-                is_variable_equal = { which = temp value = 0 }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVR_0
-    }
-}
-defined_text = {
-    name = GV_UNUSED_InternalVolume_Export_Slot4
+    name = GV_ProvView_TaxShareBG
     random = no
     text = {
         trigger = {
             NOT = { is_variable_equal = { which = oww value = 0 } }
         }
-        localisation_key = GV_UNUSED_InternalVolume_Export_Slot4
+        localisation_key = GV_ProvView_TaxShareBG
     }
     text = {
-        localisation_key = GVN_41
+        localisation_key = GV_0
     }
 }defined_text = {
     name = GVN_InternalVolume_Export_Slot5
@@ -167412,91 +166962,16 @@ defined_text = {
         localisation_key = GVN_41
     }
 }defined_text = {
-    name = GVN_UNUSED_InternalVolume_Export_Slot6
-    random = no
-    text = {
-        localisation_key = GV_N
-        trigger = {
-            check_variable = { which = owy value = 0 }
-        }
-    }
-}
-
-defined_text = {
-    name = GVL_UNUSED_InternalVolume_Export_Slot6
-    random = no
-    text = {
-        localisation_key = GVL_0
-        trigger = {
-            OR = {
-                check_variable = { which = owy value = 10000 }
-                NOT = { check_variable = { which = owy value = -10000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_1
-        trigger = {
-            OR = {
-                check_variable = { which = owy value = 1000 }
-                NOT = { check_variable = { which = owy value = -1000 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_2
-        trigger = {
-            OR = {
-                check_variable = { which = owy value = 100 }
-                NOT = { check_variable = { which = owy value = -100 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_3
-        trigger = {
-            OR = {
-                check_variable = { which = owy value = 10 }
-                NOT = { check_variable = { which = owy value = -10 } }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVL_4
-    }
-}
-defined_text = {
-    name = GVR_UNUSED_InternalVolume_Export_Slot6
-    random = no
-    text = {
-        localisation_key = GVR_11
-        trigger = {
-            variable_arithmetic_trigger = {
-                export_to_variable = { which = temp value = religion }
-                subtract_variable = { which = temp which = temp }
-                change_variable = { which = temp which = owy }
-                multiply_variable = { which = temp value = 0.001 }
-                multiply_variable = { which = temp value = 1000 }
-                subtract_variable = { which = temp which = owy }
-                is_variable_equal = { which = temp value = 0 }
-            }
-        }
-    }
-    text = {
-        localisation_key = GVR_0
-    }
-}
-defined_text = {
-    name = GV_UNUSED_InternalVolume_Export_Slot6
+    name = GV_ProvView_TaxShareOther
     random = no
     text = {
         trigger = {
             NOT = { is_variable_equal = { which = owy value = 0 } }
         }
-        localisation_key = GV_UNUSED_InternalVolume_Export_Slot6
+        localisation_key = GV_ProvView_TaxShareOther
     }
     text = {
-        localisation_key = GVN_41
+        localisation_key = GV_0
     }
 }defined_text = {
     name = GVN_UNUSED_InternalVolume_Export_Slot7
@@ -233084,6 +232559,18 @@ defined_text = {
         localisation_key = GV0_03
     }
 }defined_text = {
+    name = GVP13_TaxD_Industry
+    random = no
+    text = {
+        trigger = {
+            NOT = { is_variable_equal = { which = dnr value = 0 } }
+        }
+        localisation_key = GVP13_TaxD_Industry
+    }
+    text = {
+        localisation_key = GV0_03
+    }
+}defined_text = {
     name = GVP13_TaxD_BUProperty
     random = no
     text = {
@@ -274556,6 +274043,67 @@ defined_text = {
     }
     text = {
         localisation_key = GVN_33
+    }
+}defined_text = {
+    name = GVR3_ProvView_TaxOther
+    random = no
+    text = {
+        localisation_key = GVR_33
+        trigger = {
+            variable_arithmetic_trigger = {
+                export_to_variable = { which = temp value = religion }
+                subtract_variable = { which = temp which = temp }
+                change_variable = { which = temp which = ovb }
+                multiply_variable = { which = temp value = 0.001 }
+                multiply_variable = { which = temp value = 1000 }
+                subtract_variable = { which = temp which = ovb }
+                is_variable_equal = { which = temp value = 0 }
+            }
+        }
+    }
+    text = {
+        localisation_key = GVR_32
+        trigger = {
+            variable_arithmetic_trigger = {
+                export_to_variable = { which = temp value = religion }
+                subtract_variable = { which = temp which = temp }
+                change_variable = { which = temp which = ovb }
+                multiply_variable = { which = temp value = 0.01 }
+                multiply_variable = { which = temp value = 100 }
+                subtract_variable = { which = temp which = ovb }
+                is_variable_equal = { which = temp value = 0 }
+            }
+        }
+    }
+    text = {
+        localisation_key = GVR_31
+        trigger = {
+            variable_arithmetic_trigger = {
+                export_to_variable = { which = temp value = religion }
+                subtract_variable = { which = temp which = temp }
+                change_variable = { which = temp which = ovb }
+                multiply_variable = { which = temp value = 0.1 }
+                multiply_variable = { which = temp value = 10 }
+                subtract_variable = { which = temp which = ovb }
+                is_variable_equal = { which = temp value = 0 }
+            }
+        }
+    }
+    text = {
+        localisation_key = GVR_0
+    }
+}
+defined_text = {
+    name = GVP13_ProvView_TaxOther
+    random = no
+    text = {
+        trigger = {
+            NOT = { is_variable_equal = { which = ovb value = 0 } }
+        }
+        localisation_key = GVP13_ProvView_TaxOther
+    }
+    text = {
+        localisation_key = GV0_03
     }
 }
 defined_text = {

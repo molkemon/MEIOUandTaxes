@@ -471,6 +471,17 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = mtui_page_overview_ProvView_TaxShareSF
+	random = no
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareSF_a
+		trigger = { is_key_equal = { lhs = ProvView_TaxShareSF value = 0 } }
+	}
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareSF_b
+	}
+}
+defined_text = {
 	name = mtui_page_overview_SF_SpendTaxR
 	random = no
 	text = {
@@ -498,6 +509,17 @@ defined_text = {
 	}
 	text = {
 		localisation_key = mtui_page_overview_TaxD_RE_BU_b
+	}
+}
+defined_text = {
+	name = mtui_page_overview_ProvView_TaxShareRE
+	random = no
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareRE_a
+		trigger = { is_key_equal = { lhs = ProvView_TaxShareRE value = 0 } }
+	}
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareRE_b
 	}
 }
 defined_text = {
@@ -531,6 +553,17 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = mtui_page_overview_ProvView_TaxShareNO
+	random = no
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareNO_a
+		trigger = { is_key_equal = { lhs = ProvView_TaxShareNO value = 0 } }
+	}
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareNO_b
+	}
+}
+defined_text = {
 	name = mtui_page_overview_NO_SpendTaxR
 	random = no
 	text = {
@@ -558,6 +591,17 @@ defined_text = {
 	}
 	text = {
 		localisation_key = mtui_page_overview_TaxD_CL_BU_b
+	}
+}
+defined_text = {
+	name = mtui_page_overview_ProvView_TaxShareCL
+	random = no
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareCL_a
+		trigger = { is_key_equal = { lhs = ProvView_TaxShareCL value = 0 } }
+	}
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareCL_b
 	}
 }
 defined_text = {
@@ -591,6 +635,17 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = mtui_page_overview_ProvView_TaxShareBG
+	random = no
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareBG_a
+		trigger = { is_key_equal = { lhs = ProvView_TaxShareBG value = 0 } }
+	}
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareBG_b
+	}
+}
+defined_text = {
 	name = mtui_page_overview_BG_SpendTaxR
 	random = no
 	text = {
@@ -607,6 +662,28 @@ defined_text = {
 	}
 	text = {
 		localisation_key = mtui_page_overview_BG_SpendTaxR_d
+	}
+}
+defined_text = {
+	name = mtui_page_overview_ProvView_TaxOther
+	random = no
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxOther_a
+		trigger = { is_key_equal = { lhs = ProvView_TaxOther value = 0 } }
+	}
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxOther_b
+	}
+}
+defined_text = {
+	name = mtui_page_overview_ProvView_TaxShareOther
+	random = no
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareOther_a
+		trigger = { is_key_equal = { lhs = ProvView_TaxShareOther value = 0 } }
+	}
+	text = {
+		localisation_key = mtui_page_overview_ProvView_TaxShareOther_b
 	}
 }
 defined_text = {
