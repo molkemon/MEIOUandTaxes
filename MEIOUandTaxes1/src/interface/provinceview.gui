@@ -12827,15 +12827,8 @@ guiTypes = {
 		verticalBorder= ""
 		fullScreen = no
 
-		iconType = {
-			name ="prov_modifier_bg"
-			# spriteType = "GFX_prov_modifier_bg"
-			spriteType = "GFX_prov_modifier_bg_mnt"
-			position = { x = 0 y = 0 }
-			Orientation = "UPPER_LEFT"
-			scale = 1.1
-		}
-		
+		# no more elements than needed: while a province with hostile attrition is open the game adds one of these windows
+		# every frame and never removes it, so the longer a session the fewer FPS
 		iconType = {
 			name ="icon"
 			spriteType = "GFX_idea_unknown"
