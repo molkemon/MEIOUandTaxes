@@ -21731,6 +21731,9 @@ guiTypes = {
 				text = "2000?"
 			}
 			
+			# the building of undefended provinces: never shown, but the game looks for its elements
+			checkboxType = { name = "build_fort_no" position = { x = -9999 y = -9999 } quadTextureSprite = "GFX_courthouse_muslimgfx" }
+			instantTextBoxType = { name = "fort_no_cost" position = { x = -9999 y = -9999 } font = "vic_18" borderSize = { x = 0 y = 0 } maxWidth = 48 maxHeight = 18 format = right text = "" }
 			checkboxType = {
 				name = "build_fort_18th"
 				position = { x = 200 y = 0 }
